@@ -10,16 +10,16 @@ Also note that most of the search engine specific settings listed below are for 
 
   * [General command lines](#general-command-lines)
   * [General parameters](#general-parameters)
-    * [X!Tandem advanced parameters](#x!tandem-advanced-parameters)
-    * [MS-GF+ advanced parameters](#ms-gf+-advanced-parameters)
+    * [XTandem advanced parameters](#xtandem-advanced-parameters)
+    * [MS-GF advanced parameters](#ms-gf-advanced-parameters)
     * [MS Amanda advanced parameters](#ms-amanda-advanced-parameters)
     * [OMSSA advanced parameters](#omssa-advanced-parameters)
     * [MyriMatch advanced parameters](#myrimatch-advanced-parameters)
     * [Comet advanced parameters](#comet-advanced-parameters)
     * [Tide advanced parameters](#tide-advanced-parameters)
-    * [PepNovo+ advanced parameters](#pepnovo+-advanced-parameters)
+    * [PepNovo advanced parameters](#pepnovo-advanced-parameters)
     * [DirecTag advanced parameters](#directag-advanced-parameters)
-    * [pNovo+ advanced parameters](#pnovo+-advanced-parameters)
+    * [pNovo advanced parameters](#pnovo-advanced-parameters)
   * [Comma Separated List](#comma-separated-list)
   * [Help](#help)
 
@@ -78,7 +78,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -mods                   Lists the available modifications.
 ```
 
-## X!Tandem advanced parameters ##
+## XTandem advanced parameters ##
 
 ```
 -xtandem_dynamic_range    X!Tandem 'spectrum, dynamic range' option, default is '100'.
@@ -127,7 +127,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -xtandem_skyline_path     X!Tandem 'spectrum, skyline path' option.
 ```
 
-## MS-GF+ advanced parameters ##
+## MS-GF advanced parameters ##
 
 ```
 -msgf_decoy               MS-GF+ search decoys option, 1: true, 0: false, default is '0'.
@@ -435,7 +435,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -tide_remove_temp         Tide remove temp folders when the search is done, 1: true, 0: false, default is '1'.
 ```
 
-## PepNovo+ advanced parameters ##
+## PepNovo advanced parameters ##
 
 ```
 -pepnovo_hitlist_length   PepNovo+ number of de novo solutions [0-2000], default is '10'.
@@ -505,7 +505,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
                           DirecTag complement_score_weight, default is '1.0'.
 ```
 
-## pNovo+ advanced parameters ##
+## pNovo advanced parameters ##
 
 ```
 -pnovo_num_peptides       pNovo+ number of peptides per spectrum, default is '10'.
