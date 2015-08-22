@@ -1,3 +1,5 @@
+# IdentificationParametersCLI
+
 # IdentificationParameters Command Line Interface #
 
 IdentificationParametersCLI can be used to create an identification parameter file via the command line, for use in tools like [SearchGUI](http://searchgui.googlecode.com), [DeNovoGUI](http://denovogui.googlecode.com) and [PeptideShaker](http://peptide-shaker.googlecode.com).
@@ -6,38 +8,36 @@ Note that in most cases it is not recommended to use the command line to generat
 
 Also note that most of the search engine specific settings listed below are for expert usage only. Changes from the default settings should be done with care.
 
-  * [General command lines](#General_command_lines.md)
-  * [General parameters](#General_parameters.md)
-    * [X!Tandem advanced parameters](#X!Tandem_advanced_parameters.md)
-    * [MS-GF+ advanced parameters](#MS-GF+_advanced_parameters.md)
-    * [MS Amanda advanced parameters](#MS_Amanda_advanced_parameters.md)
-    * [OMSSA advanced parameters](#OMSSA_advanced_parameters.md)
-    * [MyriMatch advanced parameters](#MyriMatch_advanced_parameters.md)
-    * [Comet advanced parameters](#Comet_advanced_parameters.md)
-    * [Tide advanced parameters](#Tide_advanced_parameters.md)
-    * [PepNovo+ advanced parameters](#PepNovo+_advanced_parameters.md)
-    * [DirecTag advanced parameters](#DirecTag_advanced_parameters.md)
-    * [pNovo+ advanced parameters](#pNovo+_advanced_parameters.md)
-  * [Comma Separated List](#Comma_Separated_List.md)
-  * [Help](#Help.md)
-
+  * [General command lines](#general-command-lines)
+  * [General parameters](#general-parameters)
+    * [X!Tandem advanced parameters](#x!tandem-advanced-parameters)
+    * [MS-GF+ advanced parameters](#ms-gf+-advanced-parameters)
+    * [MS Amanda advanced parameters](#ms-amanda-advanced-parameters)
+    * [OMSSA advanced parameters](#omssa-advanced-parameters)
+    * [MyriMatch advanced parameters](#myrimatch-advanced-parameters)
+    * [Comet advanced parameters](#comet-advanced-parameters)
+    * [Tide advanced parameters](#tide-advanced-parameters)
+    * [PepNovo+ advanced parameters](#pepnovo+-advanced-parameters)
+    * [DirecTag advanced parameters](#directag-advanced-parameters)
+    * [pNovo+ advanced parameters](#pnovo+-advanced-parameters)
+  * [Comma Separated List](#comma-separated-list)
+  * [Help](#help)
 
 ---
 
-
 ## General command lines ##
 
-```
+```java
 java -cp SearchGUI-X.Y.Z.jar 
 eu.isas.searchgui.cmd.IdentificationParametersCLI [parameters]
 ```
 
-```
+```java
 java -cp PeptideShaker-X.Y.Z.jar 
 eu.isas.peptideshaker.cmd.IdentificationParametersCLI [parameters]
 ```
 
-```
+```java
 java -cp DeNovoGUI-X.Y.Z.jar 
 com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 ```
@@ -263,7 +263,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -omssa_format            OMSSA output format. 0: omx, 1: csv, default is 'omx'.
 ```
 
-## `MyriMatch` advanced parameters ##
+## MyriMatch advanced parameters ##
 
 ```
 -myrimatch_min_pep_length MyriMatch minumum peptide length, default is '6'.
@@ -435,7 +435,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -tide_remove_temp         Tide remove temp folders when the search is done, 1: true, 0: false, default is '1'.
 ```
 
-## `PepNovo+` advanced parameters ##
+## PepNovo+ advanced parameters ##
 
 ```
 -pepnovo_hitlist_length   PepNovo+ number of de novo solutions [0-2000], default is '10'.
@@ -453,7 +453,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -pepnovo_generate_blast   PepNovo+ generate a BLAST query. 1: true, 0: false, default is '0'.
 ```
 
-## `DirecTag` advanced parameters ##
+## DirecTag advanced parameters ##
 
 ```
 -directag_tic_cutoff      DirecTag TIC cutoff in percent, default is '85'.
@@ -505,7 +505,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
                           DirecTag complement_score_weight, default is '1.0'.
 ```
 
-## `pNovo+` advanced parameters ##
+## pNovo+ advanced parameters ##
 
 ```
 -pnovo_num_peptides       pNovo+ number of peptides per spectrum, default is '10'.
@@ -517,21 +517,17 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -pnovo_activation         pNovo+ actication type (HCD, CID or EDT), default is 'HCD'.
 ```
 
-
 ---
-
 
 ## Comma Separated List ##
 
 When using comma separated lists as input for the the PTMs, please pay attention to the quotes required. Surround the full content of the option in quotes and not the individual items:
 
-```
+```java
 -variable_mods "oxidation of m, phosphorylation of s"
 ```
 
-
 ---
-
 
 ## Help ##
 
