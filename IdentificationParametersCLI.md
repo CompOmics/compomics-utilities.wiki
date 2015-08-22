@@ -1,0 +1,538 @@
+# IdentificationParameters Command Line Interface #
+
+IdentificationParametersCLI can be used to create an identification parameter file via the command line, for use in tools like [SearchGUI](http://searchgui.googlecode.com), [DeNovoGUI](http://denovogui.googlecode.com) and [PeptideShaker](http://peptide-shaker.googlecode.com).
+
+Note that in most cases it is not recommended to use the command line to generate the identification parameter file, but rather to set up the wanted identification parameter file in the GUI, save it, and than use it in the command line processing.
+
+Also note that most of the search engine specific settings listed below are for expert usage only. Changes from the default settings should be done with care.
+
+  * [General command lines](#General_command_lines.md)
+  * [General parameters](#General_parameters.md)
+    * [X!Tandem advanced parameters](#X!Tandem_advanced_parameters.md)
+    * [MS-GF+ advanced parameters](#MS-GF+_advanced_parameters.md)
+    * [MS Amanda advanced parameters](#MS_Amanda_advanced_parameters.md)
+    * [OMSSA advanced parameters](#OMSSA_advanced_parameters.md)
+    * [MyriMatch advanced parameters](#MyriMatch_advanced_parameters.md)
+    * [Comet advanced parameters](#Comet_advanced_parameters.md)
+    * [Tide advanced parameters](#Tide_advanced_parameters.md)
+    * [PepNovo+ advanced parameters](#PepNovo+_advanced_parameters.md)
+    * [DirecTag advanced parameters](#DirecTag_advanced_parameters.md)
+    * [pNovo+ advanced parameters](#pNovo+_advanced_parameters.md)
+  * [Comma Separated List](#Comma_Separated_List.md)
+  * [Help](#Help.md)
+
+
+---
+
+
+## General command lines ##
+
+```
+java -cp SearchGUI-X.Y.Z.jar 
+eu.isas.searchgui.cmd.IdentificationParametersCLI [parameters]
+```
+
+```
+java -cp PeptideShaker-X.Y.Z.jar 
+eu.isas.peptideshaker.cmd.IdentificationParametersCLI [parameters]
+```
+
+```
+java -cp DeNovoGUI-X.Y.Z.jar 
+com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
+```
+
+## General parameters ##
+
+```
+-db	                The sequence database in FASTA format.
+
+-out                    The destination Identification Parameters file (.parameters).
+
+-frag_tol               Fragment ion mass tolerance in Dalton, default is 0.5 Da.
+
+-prec_tol               Precursor ion mass tolerance, default is '10' ppm.
+
+-prec_ppm               Precursor ion tolerance unit: ppm (1) or Da (2), default is '1'. 
+                        (NB: Not supported for DeNovoGUI as here only Dalton is used.)
+
+-enzyme                 Enzyme, default is 'Trypsin'. 
+                        Available enzymes are listed in the GUI. (Note: case sensitive.)
+
+-fixed_mods             Fixed modifications as comma separated list,
+                        e.g., "oxidation of m, phosphorylation of s"
+
+-variable_mods          Variable modifications as comma separated list,
+                        e.g., "oxidation of m, phosphorylation of s"
+
+-min_charge             Minimal charge to search for, default is '2'.
+
+-max_charge             Maximal charge to search for, default is '4'.
+
+-mc                     Number of allowed missed cleavages, default is '2'.
+
+-fi                     Type of forward ion searched, default is 'b'.
+
+-ri                     Type of rewind ion searched, default is 'y'.
+
+-mods                   Lists the available modifications.
+```
+
+## X!Tandem advanced parameters ##
+
+```
+-xtandem_dynamic_range    X!Tandem 'spectrum, dynamic range' option, default is '100'.
+
+-xtandem_npeaks           X!Tandem 'spectrum, total peaks' option, default is '50'.
+
+-xtandem_min_frag_mz      X!Tandem 'spectrum, minimum fragment mz' option, default is '200'.
+
+-xtandem_min_peaks        X!Tandem 'spectrum, minimum peaks' option, default is '15'.
+
+-xtandem_noise_suppr      X!Tandem 'spectrum, use noise suppression' option. 1: true, 0: false, default is '0'.
+
+-xtandem_min_prec_mass    X!Tandem 'spectrum, minimum parent m+h' option, default is '500'.
+
+-xtandem_quick_acetyl     X!Tandem 'protein, quick acetyl' option. 1: true, 0: false, default is '1'.
+
+-xtandem_quick_pyro       X!Tandem 'protein, quick pyrolidone' option. 1: true, 0: false, default is '1'.
+
+-xtandem_stp_bias         X!Tandem 'protein, stP bias' option. 1: true, 0: false, default is '0'.
+
+-xtandem_refine           X!Tandem 'refine' option. 1: true, 0: false, default is '1'.
+
+-xtandem_refine_evalue    X!Tandem 'refine, maximum valid expectation value' option, default is '0.01'.
+
+-xtandem_refine_unc       X!Tandem 'refine, unanticipated cleavage' option. 1: true, 0: false, default is '1'.
+
+-xtandem_refine_semi      X!Tandem 'refine, cleavage semi' option. 1: true, 0: false, default is '0'.
+
+-xtandem_refine_pot       X!Tandem 'refine, use potential modifications for full refinement' option. 
+                          1: true, 0: false, default is '0'.
+
+-xtandem_refine_p_mut     X!Tandem 'refine, point mutations' option. 1: true, 0: false, default is '0'.
+
+-xtandem_refine_snaps     X!Tandem 'refine, saps' option. 1: true, 0: false, default is '1'.
+
+-xtandem_refine_spec_synt X!Tandem 'refine, spectrum synthesis' option. 1: true, 0: false, default is '1'.
+
+-xtandem_evalue           X!Tandem 'output, maximum valid expectation value' option, default is '100'.
+
+-xtandem_output_proteins  X!Tandem 'output, proteins' option. 1: true, 0: false, default is '0'.
+
+-xtandem_output_sequences X!Tandem 'output, sequences' option. 1: true, 0: false, default is '0'.
+
+-xtandem_output_spectra   X!Tandem 'output, spectra' option. 1: true, 0: false, default is '0'.
+
+-xtandem_skyline_path     X!Tandem 'spectrum, skyline path' option.
+```
+
+## MS-GF+ advanced parameters ##
+
+```
+-msgf_decoy               MS-GF+ search decoys option, 1: true, 0: false, default is '0'.
+
+-msgf_instrument          MS-GF+ instrument id option, 
+                          0: Low-res LCQ/LTQ (Default), 
+                          1: High-res LTQ, 2: TOF, 3: Q-Exactive.
+
+-msgf_fragmentation       MS-GF+ fragmentation id option, 
+                          0: As written in the spectrum or CID if no info (Default), 
+                          1: CID, 2: ETD, 3: HCD.
+
+-msgf_protocol            MS-GF+ protocol id option, 0: Automatic (Default), 
+                          1: Phosphorylation, 2: iTRAQ, 3: iTRAQPhospho, 4: TMT, 5: Standard.
+
+-msgf_min_pep_length      MS-GF+ minumum peptide length, default is '6'.
+
+-msgf_max_pep_length      MS-GF+ maximum peptide length, default is '30'.
+
+-msgf_num_matches         MS-GF+ maximum number of spectrum matches, default is '1'.
+
+-msgf_additional          MS-GF+ additional features, 0: output basic scores only (Default), 
+                          1: output additional features.
+
+-msgf_isotope_low         MS-GF+ lower isotope error range, default is '0'.
+
+-msgf_isotope_high        MS-GF+ upper isotope error range, default is '1'.
+
+-msgf_termini             MS-GF+ number of tolerable termini, e.g. 0: non-tryptic, 1: semi-tryptic, 
+                          2: fully-tryptic, default is '2'.
+
+-msgf_num_ptms            MS-GF+ max number of PTMs per peptide, default is '2'.
+```
+
+## MS Amanda advanced parameters ##
+
+```
+-ms_amanda_decoy          MS Amanda generate decoys option, 0: false, 1: true, default is '0'.
+
+-ms_amanda_instrument     MS Amanda instrument id option. Available enzymes are listed in the GUI. 
+                          (Note: case sensitive.).
+
+-ms_amanda_max_rank       MS Amanda maximum rank, default is '5'.
+
+-ms_amanda_mono           MS Amanda use monoisotopic mass values, 0: false, 1: true, default is '1'.
+
+-ms_low_mem_mode          MS Amanda use low memory mode option, 0: false, 1: true, default is '1'.
+```
+
+## OMSSA advanced parameters ##
+
+```
+-omssa_memory            OMSSA map sequences in memory option, 1: true, 0: false, default is '1'.
+
+-omssa_isotopes          OMSSA number of isotopes option, integer, 0: monoisotopic, default is '0'.
+
+-omssa_neutron           Mass after which OMSSA should consider neutron exact mass, default is '1446.94'.
+
+-omssa_low_intensity     OMSSA low intensity cutoff as percentage of the most intense peak, default is '0.0'.
+
+-omssa_high_intensity    OMSSA high intensity cutoff as percentage of the most intense peak, default is '0.2'.
+
+-omssa_intensity_incr    OMSSA intensity increment, default is '0.0005'.
+
+-omssa_single_window_wd  OMSSA single charge window width in Da, integer, default is '27'.
+
+-omssa_double_window_wd  OMSSA double charge window width in Da, integer, default is '14'.
+
+-omssa_single_window_pk  OMSSA single charge window number of peaks, integer, default is '2'.
+
+-omssa_double_window_pk  OMSSA double charge window number of peaks, integer, default is '2'.
+
+-omssa_min_ann_int_pks   OMSSA minimum number of annotated peaks among the most intense ones, integer, 
+                         default is '6'.
+
+-omssa_min_annotated_peaks
+                         OMSSA minimum number of annotated peaks, integer, default is '2'.
+
+-omssa_min_peaks         OMSSA minimum number of peaks, integer, default is '4'.
+
+-omssa_methionine        OMSSA N-terminal methionine cleavage option, 1: true, 0: false, default is '1'.
+
+-omssa_max_ladders       OMSSA maximum number of m/z ladders, integer, default is '128'.
+
+-omssa_max_frag_charge   OMSSA maximum fragment charge, integer, default is '2'.
+
+-omssa_fraction          OMSSA fraction of peaks to estimate charge 1, default is '0.95'.
+
+-omssa_plus_one          OMSSA estimate plus one charge algorithmically option, 
+                         1: true, 0: false, default is '1'.
+
+-omssa_charge            OMSSA fragment charge option, 1: plus, 0: minus, default is '1'.
+
+-omssa_prec_per_spectrum OMSSA minimum number of precursors per spectrum, integer, default is '1'.
+
+-omssa_forward           OMSSA include first forward ion (b1) in search, 1: true, 0: false, default is '0'.
+
+-omssa_rewind            OMSSA search rewind (C-terminal) ions option, 1: true, 0: false, default is '1'.
+
+-omssa_max_frag_series   OMSSA maximum fragment per series option, integer, default is '100'.
+
+-omssa_corr              OMSSA use correlation correction score option, 1: true, 0: false, default is '1'.
+
+-omssa_consecutive_p     OMSSA consecutive ion probability, default is '0.5'.
+
+-omssa_it_sequence_evalue
+                         OMSSA e-value cutoff to consider a sequence in the iterative search 0.0 means all, 
+                         default is '0.0'.
+
+-omssa_it_spectrum_evalue
+                         OMSSA e-value cutoff to consider a spectrum in the iterative search 0.0 means all, 
+                         default is '0.01'.
+
+-omssa_it_replace_evalue OMSSA e-value cutoff to replace a hit in the iterative search 0.0 means keep best, 
+                         default is '0.0'.
+
+-omssa_remove_prec       OMSSA remove precursor option, 1: true, 0: false, default is '1'.
+
+-omssa_scale_prec        OMSSA scale precursor mass option, 1: true, 0: false, default is '0'.
+
+-omssa_estimate_charge   OMSSA estimate precursor charge option, 1: true, 0: false, default is '1'.
+
+-omssa_max_evalue        OMSSA maximal evalue considered, default is '100'.
+
+-omssa_hitlist_length    OMSSA hitlist length, 0 means all, default is '0'.
+
+-omssa_hitlist_charge    OMSSA number of hits per spectrum per charge, default is '30'.
+
+-omssa_min_pep_length    OMSSA minumum peptide length (semi-tryptic or no enzyme searches only).
+
+-omssa_max_pep_length    OMSSA maximum peptide length (OMSSA semi-tryptic or no enzyme searches only).
+
+-omssa_format            OMSSA output format. 0: omx, 1: csv, default is 'omx'.
+```
+
+## `MyriMatch` advanced parameters ##
+
+```
+-myrimatch_min_pep_length MyriMatch minumum peptide length, default is '6'.
+
+-myrimatch_max_pep_length MyriMatch maximum peptide length, default is '30'.
+
+-myrimatch_min_prec_mass  MyriMatch minumum precursor mass, default is '0.0'.
+
+-myrimatch_max_prec_mass  MyriMatch maximum precursor mass, default is '10000.0'.
+
+-myrimatch_isotope_low    MyriMatch lower isotope error range, default is '-1'.
+
+-myrimatch_isotope_high   MyriMatch upper isotope error range, default is '2'.
+
+-myrimatch_num_matches    MyriMatch maximum number of spectrum matches, default is '10'.
+
+-myrimatch_num_ptms       MyriMatch max number of PTMs per peptide, default is '2'.
+
+-myrimatch_fragmentation  MyriMatch fragmentation method, 
+                          cid (b, y), etd (c, z*) 
+                          or manual (a comma-separated list of [abcxyz] 
+                          or z* (z+1), e.g. manual:b,y,z).
+
+-myrimatch_termini        MyriMatch number of enzymatic termini, 
+                          e.g. 0: non-tryptic, 1: semi-tryptic, 
+                          2: fully-tryptic, default is '2'.
+
+-myrimatch_plus_three     MyriMatch smart plus three option, 
+                          1: true, 0: false, default is '1'.
+
+-myrimatch_xcorr          MyriMatch xcorr option, 1: true, 0: false, default is '0'.
+
+-myrimatch_tic_cutoff     MyriMatch TIC cutoff percentage, default is '0.98'.
+
+-myrimatch_intensity_classes
+                          MyriMatch number of intensity classes, default is '3'.
+
+-myrimatch_class_multiplier
+                          MyriMatch class multiplier option, default is '2'.
+
+-myrimatch_num_batches    MyriMatch number of batches option, default is '50'.
+
+-myrimatch_max_peak       MyriMatch max peak count option, default is '100'.
+```
+
+## Comet advanced parameters ##
+
+```
+-comet_num_matches        Comet maximum number of spectrum matches, default is '10'.
+
+-comet_num_ptms           Comet max number of PTMs per peptide, default is '10'.
+
+-comet_req_ptms           Comet require at least one variable PTM per peptide, 
+                          1: true, 0: false, default is '0'.
+
+-comet_min_peaks          Comet min number of peaks for a spectrum, default is '10'.
+
+-comet_min_peak_int       Comet min peak intensity, default is '0.0'.
+
+-comet_remove_prec        Comet remove precursor, 0: off, 1: on, 
+                          2: as expected for ETD/ECD spectra, default is '0'.
+
+-comet_remove_prec_tol    Comet remove precursor tolerance, default is '1.5'.
+
+-comet_clear_mz_range_lower
+                          Comet clear mz range lower, default is '0.0'.
+
+-comet_clear_mz_range_upper
+                          Comet clear mz range upper, default is '0.0'.
+
+-comet_enzyme_type        Comet enzyme type, 1: semi-specific, 2: full-enzyme, 
+                          8: unspecific N-term, 9: unspecific C-term, default is '2'.
+
+-comet_isotope_correction Comet isotope correction, 0: off, 1: -1,0,+1,+2,+3, 
+                          2: -8,-4,0,+4,+8, default is '0'.
+
+-comet_min_prec_mass      Comet minimum precursor mass, default is '0.0'.
+
+-comet_max_prec_mass      Comet maximum precursor mass, default is '10000.0'.
+
+-comet_max_frag_charge    Comet maximum fragment charge [1-5], default is '3'.
+
+-comet_remove_meth        Comet remove methionine, 1: true, 0: false, default is '0'.
+
+-comet_batch_size         Comet batch size, '0' means load and search all spectra at once, 
+                          default is '0'.
+
+-comet_theoretical_fragment_ions
+                          Comet theoretical_fragment_ions option, default is '1'.
+
+-comet_frag_bin_offset    Comet fragment bin offset, default is '0.0'.
+```
+
+## Tide advanced parameters ##
+
+```
+-tide_num_ptms            Tide max number of PTMs per peptide, default is no limit.
+
+-tide_num_ptms_per_type   Tide max number of PTMs of each type per peptide, default is '2'.
+
+-tide_min_pep_length      Tide minumum peptide length, default is '6'.
+
+-tide_max_pep_length      Tide maximum peptide length, default is '30'.
+
+-tide_min_prec_mass       Tide minumum precursor mass, default is '200.0'.
+
+-tide_max_prec_mass       Tide maximum precursor mass, default is '7200.0'.
+
+-tide_decoy_format        Tide decoy fomat (none|shuffle|peptide-reverse|protein-reverse), default is 'none'.
+
+-tide_keep_terminals      Tide keep terminal amino acids when creating decoys (N|C|NC|none), default is 'NC'.
+
+-tide_dedoy_seed          Tide decoy seed, default is '1'.
+
+-tide_output_folder       Tide output folder (relative to the Tide working folder), default is 'crux-output'.
+
+-tide_print_peptides      Tide print peptides, 1: true, 0: false, default is '0'.
+
+-tide_verbosity           Tide progress display verbosity (0|10|20|30|40|50|60), default is '30'.
+
+-tide_monoisotopic        Tide monoisotopic precursor, 1: true, 0: false, default is '1'.
+
+-tide_clip_n_term         Tide clip n term methionine, 1: true, 0: false, default is '0'.
+
+-tide_digestion_type      Tide digetion type (full-digest or partial-digest), default is 'full-digest'.
+
+-tide_compute_sp          Tide compute sp score, 1: true, 0: false, default is '0'.
+
+-tide_max_psms            Tide maximum number of spectrum matches spectrum, default is '10'.
+
+-tide_compute_p           Tide compute exact p-values, 1: true, 0: false, default is '0'.
+
+-tide_min_spectrum_mz     Tide minimum spectrum mz, default is '0.0'.
+
+-tide_max_spectrum_mz     Tide maximum spectrum mz, default is no limit.
+
+-tide_min_spectrum_peaks  Tide min spectrum peaks, default is '20'.
+
+-tide_spectrum_charges    Tide spectrum charges (1|2|3|all), default is 'all'.
+
+-tide_remove_prec         Tide remove precursor, 1: true, 0: false, default is '0'.
+
+-tide_remove_prec_tol     Tide remove precursor tolerance, default is '1.5'.
+
+-tide_progress_indicator  Tide progress indicator frequency, default is '1000'.
+
+-tide_use_flanking        Tide use flanking peaks, 1: true, 0: false, default is '0'.
+
+-tide_use_neutral_losses  Tide use neutral losses peaks, 1: true, 0: false, default is '0'.
+
+-tide_mz_bin_width        Tide mz bin width, default is '0.02'.
+
+-tide_mz_bin_offset       Tide mz bin offset, default is '0.0'.
+
+-tide_concat              Tide concatenate target and decoy results, 1: true, 0: false, default is '0'.
+
+-tide_store_spectra       Tide file name in with to store the binary spectra, default is null, i.e., not set.
+
+-tide_export_text         Tide export text file, 1: true, 0: false, default is '1'.
+
+-tide_export_sqt          Tide export SQT file, 1: true, 0: false, default is '0'.
+
+-tide_export_pepxml       Tide export pepxml, 1: true, 0: false, default is '0'.
+
+-tide_export_mzid         Tide export mzid, 1: true, 0: false, default is '0'.
+
+-tide_export_pin          Tide export Percolator input file, 1: true, 0: false, default is '0'.
+
+-tide_remove_temp         Tide remove temp folders when the search is done, 1: true, 0: false, default is '1'.
+```
+
+## `PepNovo+` advanced parameters ##
+
+```
+-pepnovo_hitlist_length   PepNovo+ number of de novo solutions [0-2000], default is '10'.
+
+-pepnovo_estimate_charge  PepNovo+ estimate precursor charge option. 1: true, 0: false, default is '1'.
+
+-pepnovo_correct_prec_mass
+                          PepNovo+ correct precursor mass option. 1: true, 0: false, default is '1'.
+
+-pepnovo_discard_spectra  PepNovo+ discard low quality spectra optoin. 1: true, 0: false, default is '1'.
+
+-pepnovo_fragmentation_model
+                          PepNovo+ fragmentation model, default is 'CID_IT_TRYP'.
+
+-pepnovo_generate_blast   PepNovo+ generate a BLAST query. 1: true, 0: false, default is '0'.
+```
+
+## `DirecTag` advanced parameters ##
+
+```
+-directag_tic_cutoff      DirecTag TIC cutoff in percent, default is '85'.
+
+-directag_max_peak_count  DirecTag max peak count, default is '400'.
+
+-directag_intensity_classes
+                          DirecTag number of intensity classses, default is '3'.
+
+-directag_adjust_precursor
+                          DirecTag adjust precursor, 1: true, 0: false, default is '0'.
+
+-directag_min_adjustment  DirecTag minimum precursor adjustment, default is '-2.5'.
+
+-directag_max_adjustment  DirecTag maximum precursor adjustment, default is '2.5'.
+
+-directag_adjustment_step DirecTag precursor adjustment step, default is '0.1'.
+
+-directag_charge_states   DirecTag number of charge states considered, default is '3'.
+
+-directag_output_suffix   DirecTag output suffic, default is no suffix.
+
+-directag_ms_charge_state DirecTag use charge state from M spectrum, 1: true, 0: false, default is '0'.
+
+-directag_duplicate_spectra
+                          DirecTag duplicate spectra per charge, 1: true, 0: false, default is '1'.
+
+-directag_deisotoping     DirecTag deisotoping mode, default is '0', 0: no deisotoping, 
+                          1: precursor only, 2: precursor and candidate.
+
+-directag_isotope_tolerance
+                          DirecTag isotope mz tolerance, default is '0.25'.
+
+-directag_complement_tolerance
+                          DirecTag complement mz tolerance, default is '0.5'.
+
+-directag_tag_length      DirecTag tag length, default is '3'.
+
+-directag_max_var_mods    DirecTag maximum variable modifications per sequence, default is '2'.
+
+-directag_max_tag_count   DirecTag maximum tag count, default is '20'.
+
+-directag_intensity_weight
+                          DirecTag intensity score weight, default is '1.0'.
+
+-directag_fidelity_weight DirecTag fidelity score weight, default is '1.0'.
+
+-directag_complement_weight
+                          DirecTag complement_score_weight, default is '1.0'.
+```
+
+## `pNovo+` advanced parameters ##
+
+```
+-pnovo_num_peptides       pNovo+ number of peptides per spectrum, default is '10'.
+
+-pnovo_lower_prec         pNovo+ minimum precursor mass, default is '300'.
+
+-pnovo_upper_prec         pNovo+ maximum precursor mass, default is '5000'.
+
+-pnovo_activation         pNovo+ actication type (HCD, CID or EDT), default is 'HCD'.
+```
+
+
+---
+
+
+## Comma Separated List ##
+
+When using comma separated lists as input for the the PTMs, please pay attention to the quotes required. Surround the full content of the option in quotes and not the individual items:
+
+```
+-variable_mods "oxidation of m, phosphorylation of s"
+```
+
+
+---
+
+
+## Help ##
+
+If you experience any problems with the command lines or have any suggestion please contact us via the [PeptideShaker mailing list](https://groups.google.com/group/peptide-shaker).
