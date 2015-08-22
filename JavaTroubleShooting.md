@@ -4,11 +4,9 @@ The aim of this page is to provide help with common Java related issues that one
 
 ## Installing Java ##
 
-  * Do you have Java installed? Download the latest version of Java  [here](http://java.sun.com/javase/downloads/index.jsp). (You only need the JRE version (and not the JDK version) to run CompOmics tools.) [64 bit is always recommended!](#32_bit_vs_64_bit.md)
-
+  * Do you have Java installed? Download the latest version of Java  [here](http://java.sun.com/javase/downloads/index.jsp). (You only need the JRE version (and not the JDK version) to run CompOmics tools.) [64 bit is always recommended!](#32-bit-vs-64-bit)
 
 ---
-
 
 ## Memory Issues ##
 
@@ -16,9 +14,7 @@ The aim of this page is to provide help with common Java related issues that one
 
   * **Memory Issues II** - Using more than 2 GB of memory requires 64 bit Java. Downloaded from the same location as the 32 bit version: [Java](http://java.sun.com/javase/downloads/index.jsp). _Note that 64 bit Java only works on 64 bit operating systems!_
 
-
 ---
-
 
 ## 32 bit vs 64 bit ##
 
@@ -26,13 +22,11 @@ The aim of this page is to provide help with common Java related issues that one
 
   * **Multiple Installations** - If you have both 32 and 64 bit versions of Java the operating system can get confused about which version to use when running Java tools. For Windows the CompOmics tools try to default to the 64 bit version of Java. You can override this option by setting your own Java Home, by creating a file called `JavaHome.txt` in the `resources\conf` folder of the tool, with the path to the bin folder of the Java installation, e.g., `C:\Program Files\Java\jdk1.7.0_21\bin\`. If the folder does not exist (or it does not contain the required files), the default Java version will be used.
 
-
 ---
-
 
 ## Tool Does Not Start ##
 
-  * **Does Not Start I** - Do you have Java installed? Download the latest version of Java  [here](http://java.sun.com/javase/downloads/index.jsp) and try again. (You only need the JRE version (and not the JDK version) to run CompOmics tools.) [64 bit is always recommended!](#32_bit_vs_64_bit.md)
+  * **Does Not Start I** - Do you have Java installed? Download the latest version of Java  [here](http://java.sun.com/javase/downloads/index.jsp) and try again. (You only need the JRE version (and not the JDK version) to run CompOmics tools.) [64 bit is always recommended!](#32-bit-vs-64-bit)
 
   * **Does Not Start II** - Have you unzipped the zip file? You need to unzip the file before double clicking the jar file. If you get the message "A Java Exception has occurred", you are most likely trying to run the tool from within the zip file. Unzip the file and try again.
 
@@ -42,9 +36,7 @@ The aim of this page is to provide help with common Java related issues that one
 
   * **Unidentified Developer** - If you run Java applications on a Mac you can get the warning _"Application" can't be opened because it is from an unidentified developer_. To escape this warning control-click on the file icon and then select "Open." This will give you the option of opening it regardless of its unidentified source. This only has to be done once for each version of the application.
 
-
 ---
-
 
 ## Need More Help? ##
 
