@@ -1,33 +1,31 @@
+# Examples
 
 ---
-
 
 ## Contents ##
 
-  * [Spectrum Panel](#Spectrum_Panel.md)
-  * [Chromatogram Panel](#Chromatogram_Panel.md)
-  * [Isotopic Distribution Calculation](#Isotopic_Distribution_Calculation.md)
-  * [In Silico Protein Digestion](#In_Silico_Protein_Digestion.md)
-  * [Proteomics Experiments Standardized Customizable Objects](#Proteomics_Experiments_Standardized_Customizable_Objects.md)
-  * [Automatic Generation of Data Access Code](#Automatic_Generation_of_Data_Access_Code.md)
+  * [Spectrum Panel](#spectrum-panel)
+  * [Chromatogram Panel](#chromatogram-panel)
+  * [Isotopic Distribution Calculation](#isotopic-distribution-calculation)
+  * [In Silico Protein Digestion](#in-silico-protein-digestion)
+  * [Proteomics Experiments Standardized Customizable Objects](#proteomics-experiments-standardized-customizable-objects)
+  * [Automatic Generation of Data Access Code](#automatic-generation-of-data-access-code)
 
-For the complete source code of all demos see the [Source tab](http://code.google.com/p/compomics-utilities/source/checkout). The source of the demos are in the com.compomics.util.examples package.
+For the complete source code of all demos see the com.compomics.util.examples package.
 
 See also the  [compomics-utilities JavaDoc](http://genesis.ugent.be/maven2/com/compomics/utilities/javadoc/).
 
-
 ---
-
 
 ## Spectrum Panel ##
 
-![![](http://compomics-utilities.googlecode.com/svn/wiki/images/SpectrumPanel_small.png)](http://compomics-utilities.googlecode.com/svn/wiki/images/SpectrumPanel.png)
+[![](https://github.com/compomics/compomics-utilities/wiki/images/SpectrumPanel_small.png)](https://github.com/compomics/compomics-utilities/wiki/images/SpectrumPanel.png)
 
 The SpectrumPanel makes it straightforward to visualize and manipulate annotated MS spectra. Various ways of interacting with the spectra are supported, including zooming and peak picking.
 
 To use the SpectrumPanel in your project do the following:
 
-```
+```java
     // create spectrum panel
     SpectrumPanel spectrumPanel = new SpectrumPanel(
         "your mzValues",               // double [] of mz values 
@@ -63,7 +61,7 @@ Reference areas can be added to the SpectrumPanel.
 
 X-axis:
 
-```
+```java
 spectrumPanel.addReferenceAreaXAxis(new ReferenceArea(
     "1",         // reference area unique identifier
     "A",         // reference area label
@@ -77,7 +75,7 @@ spectrumPanel.addReferenceAreaXAxis(new ReferenceArea(
 
 Y-axis:
 
-```
+```java
 spectrumPanel.addReferenceAreaYAxis(new ReferenceArea(
     "2",
     "Low", 
@@ -91,25 +89,23 @@ spectrumPanel.addReferenceAreaYAxis(new ReferenceArea(
 
 To remove a reference area:
 
-```
+```java
 spectrumPanel.removeReferenceAreaXAxis("1");
 ```
 
-[Top of page](#Contents.md)
-
+[Top of page](#contents)
 
 ---
 
-
 ## Chromatogram Panel ##
 
-![![](http://compomics-utilities.googlecode.com/svn/wiki/images/ChromatogramPanel_small.png)](http://compomics-utilities.googlecode.com/svn/wiki/images/ChromatogramPanel.png)
+[![](https://github.com/compomics/compomics-utilities/wiki/images/ChromatogramPanel_small.png)](https://github.com/compomics/compomics-utilities/wiki/images/ChromatogramPanel.png)
 
 The ChromatogramPanel makes it straightforward to visualize chromatograms. Various ways of interacting with the chromatograms are supported, including zooming and peak picking.
 
 To use the ChromatogramPanel in your project do the following:
 
-```
+```java
     // create the chromatogram panel
     ChromatogramPanel chromatogramPanel = new ChromatogramPanel(
         xAxisData,      // double[] with all the X axis data
@@ -125,23 +121,21 @@ To use the ChromatogramPanel in your project do the following:
 
 **Reference Areas**
 
-Reference areas can be added to the ChromatogramPanel in the same way as for [SpectrumPanels](#Spectrum_Panel.md).
+Reference areas can be added to the ChromatogramPanel in the same way as for [SpectrumPanels](#spectrum-panel).
 
-[Top of page](#Contents.md)
-
+[Top of page](#contents)
 
 ---
 
-
 ## Isotopic Distribution Calculation ##
 
-![![](http://compomics-utilities.googlecode.com/svn/wiki/images/IsotopicDistributionPanel_small.png)](http://compomics-utilities.googlecode.com/svn/wiki/images/IsotopicDistributionPanel.png)
+[![](https://github.com/compomics/compomics-utilities/wiki/images/IsotopicDistributionPanel_small.png)](https://github.com/compomics/compomics-utilities/wiki/images/IsotopicDistributionPanel.png)
 
 The Isotopic Distribution Calculation makes is simple to calculate and display the isotopic distribution of a peptide with different charges and labels.
 
 To use the ChromatogramPanel in your project do the following:
 
-```
+```java
     // create an isotopic distribution panel
     IsotopicDistributionPanel isotopicDistributionPanel =
         new IsotopicDistributionPanel(
@@ -192,23 +186,21 @@ To use the ChromatogramPanel in your project do the following:
 
 **Reference Areas**
 
-Reference areas can be added to the IsotopicDistributionPanel in the same way as for [SpectrumPanels](#Spectrum_Panel.md).
+Reference areas can be added to the IsotopicDistributionPanel in the same way as for [SpectrumPanels](#spectrum-panel).
 
-[Top of page](#Contents.md)
-
+[Top of page](#contents)
 
 ---
 
-
 ## In Silico Protein Digestion ##
 
-![![](http://compomics-utilities.googlecode.com/svn/wiki/images/InSilicoDigestionPanel_small.png)](http://compomics-utilities.googlecode.com/svn/wiki/images/InSilicoDigestionPanel.png)
+[![](https://github.com/compomics/compomics-utilities/wiki/images/InSilicoDigestionPanel_small.png)](https://github.com/compomics/compomics-utilities/wiki/images/InSilicoDigestionPanel.png)
 
 The In Silico Protein Digestion can be used to _in silico_ digest a protein sequence, wither from a FASTA or a continous sequence of amino acids.
 
 To use the In Silico Protein Digestion in your project do the following:
 
-```
+```java
     // the protein sequence
     String proteinSequence = "your protein sequence";
   
@@ -251,22 +243,19 @@ To use the In Silico Protein Digestion in your project do the following:
 
 ```
 
-[Top of page](#Contents.md)
-
+[Top of page](#contents)
 
 ---
 
-
 ## Proteomics Experiments Standardized Customizable Objects ##
 
-[![](http://compomics-utilities.googlecode.com/svn/wiki/images/experiment_small.png)](http://compomics-utilities.googlecode.com/svn/wiki/images/experiment.bmp)
+[![](https://github.com/compomics/compomics-utilities/wiki/images/experiment_small.png)](https://github.com/compomics/compomics-utilities/wiki/images/experiment.bmp)
 
 The experiment package provides a standardized customizable objects for proteomics experiments. It consists of four main parts: biology, mass spectrometry, identification and quantification.
 
-
 The handling of post-translational modifications is externalized allowing user specified modification processing:
 
-```
+```java
 	// load modifications from a modification file
 	PTMFactory.getInstance().importModifications(modificationFile);
 
@@ -274,10 +263,9 @@ The handling of post-translational modifications is externalized allowing user s
         Iterator<PTM> ptmIt = ptmFactory.getPtmIterator();
 ```
 
-
 Once the modifications loaded, one can easily load identifications from Mascot, OMSSA and X!Tandem into a standard structure:
 
-```
+```java
 	// load your identification file "yourFile" (Mascot DAT file, OMSSA OMX file or X!Tandem XML file)
         File identificationFile = new File(yourFile);	
 	
@@ -288,10 +276,9 @@ Once the modifications loaded, one can easily load identifications from Mascot, 
 	HashSet<SpectrumMatch> matches = mascotReader.getAllSpectrumMatches();
 ```
 
-
 Theoretic fragment ions can be generated using the FragmentFactory and specta can be annotated afterward:
 
-```
+```java
 	// Load the fragment factory
 	FragmentFactory fragmentFactory = FragmentFactory.getInstance();
 
@@ -304,28 +291,23 @@ Theoretic fragment ions can be generated using the FragmentFactory and specta ca
 	// Annotate the spectrum with the desired m/z tolerance (mzTolerance)
         // and with the desired minimal peak intensity (intensityMin)
 	spectrumAnnotator.annotateSpectrum(peptide, spectrum, mzTolerance, intensityMin);
-
 ```
-
 
 It is also possible to attach the spectra to the current ProteomicAnalysis. Currently mgf and mzML files are supported. mzML files are handled by [jmzml](http://jmzml.googlecode.com). It is possible to load all spectra or only identified spectra:
 
-```
-
+```java
 	// Load all spectra in the spectrum collection of the proteomicAnalysis
 	proteomicAnalysis.getSpectrumCollection().addSpectra(spectrumFile);
 
 	// Load all spectra identified by the given MS2Identification
 	proteomicAnalysis.getSpectrumCollection().addIdentifiedSpectra(spectrumFile, ms2Identification);
-
 ```
 
-The corresponding XML files are [provided in the package](http://code.google.com/p/compomics-utilities/source/browse/#svn/trunk/exampleFiles/experiment) and are also generated by [SearchGUI](http://searchgui.googlecode.com) after each search.
-
+The corresponding XML files are exampleFiles/experiment package and are also generated by [SearchGUI](http://searchgui.googlecode.com) after each search.
 
 Enzymes used for OMSSA and X!Tandem are located in an external XML file and can be accessed:
 
-```
+```java
 	// load the enzymes
 	EnzymeFactory.getInstance().importEnzymes(enzymeFile);
 	
@@ -335,7 +317,7 @@ Enzymes used for OMSSA and X!Tandem are located in an external XML file and can 
 
 FASTA files can be loaded into the structure. The proteins are loaded into the SequenceDataBase class:
 
-```
+```java
 	// Create a new SequenceDataBase
 	SequenceDataBase db = new SequenceDataBase("SGD", "test");
 
@@ -345,9 +327,7 @@ FASTA files can be loaded into the structure. The proteins are loaded into the S
 
 	// Import your fasta file
 	db.importDataBase(fastaHeaderParser, fastaFile);
-
 ```
-
 
 All experiment objects can be completed by user-defined parameters. They all extend the ExperimentObject class:
 
@@ -364,8 +344,7 @@ All experiment objects can be completed by user-defined parameters. They all ext
 
 It is possible to save/open compomics experiments. This is achieved by the serialization of the instance of the Experiment object and all its attributes. The class ExperimentIO makes this operation straightforward, note however that spectrum peak lists will be emptied before saving:
 
-```
-
+```java
     // experimentIO will take care of the saving/opening of files
     ExperimentIO experimentIO = new ExperimentIO();   
  
@@ -380,12 +359,9 @@ It is possible to save/open compomics experiments. This is achieved by the seria
 
 ```
 
-
-[Top of page](#Contents.md)
-
+[Top of page](#contents)
 
 ---
-
 
 ## Automatic Generation of Data Access Code ##
 
@@ -393,7 +369,7 @@ Proteomics data is often stored in relational databases and to use the data the 
 
 Usage:
 
-```
+```java
 java -cp utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
 
 Usage:
@@ -402,7 +378,7 @@ Usage:
 
 Example:
 
-```
+```java
 java -cp
 utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator 
 --user TestUser --password BadPassword com.mysql.jdbc.Driver
@@ -411,7 +387,6 @@ utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
 
 The above command line will create a class called TestTableAccessor in the com.compomics.test.db package that can be used to access the data in the tabled named ´testTable´, using the provided user name and password to access the database.
 
-[Top of page](#Contents.md)
-
+[Top of page](#contents)
 
 ---
