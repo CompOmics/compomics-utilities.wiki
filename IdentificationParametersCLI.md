@@ -46,7 +46,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 ## General parameters ##
 
 ```
--db	                The sequence database in FASTA format.
+-db                     The sequence database in FASTA format.
 
 -out                    The destination Identification Parameters file (.parameters).
 
