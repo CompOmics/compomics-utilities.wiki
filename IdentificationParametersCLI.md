@@ -76,13 +76,16 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -frag_tol                 Fragment ion mass tolerance in Dalton, default is 0.5 Da.
 
 -enzyme                   Enzyme, default is 'Trypsin'. 
-                          Available enzymes are listed in the GUI. (Note: case sensitive.)
+                          Available enzymes are listed in the GUI.
+                          Note: case sensitive.
 
 -fixed_mods               Fixed modifications as comma separated list,
-                          e.g., "Oxidation of M, Phosphorylation of S" (Note: case sensitive.)
+                          e.g., "Oxidation of M, Phosphorylation of S"
+                          Note: case sensitive.
 
 -variable_mods            Variable modifications as comma separated list,
-                          e.g., "Oxidation of M, Phosphorylation of S" (Note: case sensitive.)
+                          e.g., "Oxidation of M, Phosphorylation of S"
+                          Note: case sensitive.
 
 -min_charge               Minimal charge to search for, default is '2'.
 
