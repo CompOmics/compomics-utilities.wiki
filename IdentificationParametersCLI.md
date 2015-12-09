@@ -58,7 +58,7 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 ```
 -out                      The destination Identification Parameters file (.par).
 
--id_params                An identification parameters file to modify.
+-id_params                An identification parameters file to modify (optional).
 
 -mods                     Lists the available modifications.
 ```
