@@ -60,7 +60,9 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 
 -id_params                An identification parameters file to modify (optional).
 
--mods                     Lists the available modifications in the format "Name (Description)". Use the name only for the setting of parameters.
+-mods                     Lists the available modifications.
+                          "Name (Description)" is given for every modification.
+                          Use the name for the setting of parameters.
 ```
 
 ## Spectrum matching parameters ##
