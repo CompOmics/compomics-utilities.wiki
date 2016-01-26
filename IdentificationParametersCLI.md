@@ -281,6 +281,8 @@ The following parameters allow controlling specific identification algorithms sp
 
 -xtandem_evalue           X!Tandem 'output, maximum valid expectation value' option, default is '0.01'.
 
+-xtandem_output_results   X!Tandem 'output, results' option (all|valid|stochastic), default is 'all'.
+
 -xtandem_output_proteins  X!Tandem 'output, proteins' option.
                           1: true, 0: false, default is '0'.
 
