@@ -51,7 +51,9 @@ The aim of this page is to provide help with common Java related issues that one
 
 If you have a very high resolution screen the text and icons in your Java tools may be too small to read clearly. This is due to a known issue in Java itself where the information is not rescaled. A proper fix will hopefully be introduced in an upcoming release of Java.
 
-For advanced Windows users there is a possible fix that includes editing the manifest of the Java executables. _Again note that this is done at your own risk and that we take no responsibility for the below suggestion._
+For advanced Windows users there is a possible fix that includes editing the manifest of the Java executables. 
+
+_Again note that this is done at your own risk and that we take no responsibility for the below suggestion._
 
 1) Download an exe decompiler/editor. (For example the free Resource Hacker: http://angusj.com/resourcehacker/)
 
