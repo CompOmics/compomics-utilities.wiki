@@ -133,6 +133,10 @@ The following parameters allow controlling the identification workflow in detail
 
 -sequence_matching_x      The maximal share of Xs in a sequence, 0.25 means 25% of Xs, default is 0.25.
 
+
+-ptm_alignment           Align peptide ambiguously localized PTMs on confident sites 
+                          (1: true, 0: false, default is '1').
+
 ```
 
 ## Import Filters ##
