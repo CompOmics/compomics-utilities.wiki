@@ -102,6 +102,9 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 
 -ri                       Type of rewind ion searched, default is 'y'.
 
+-min_isotope              Minimum precursor isotope, default is '0'.
+
+-max_isotope              Maximum precursor isotope, default is '1'.
 ```
 
 ## Advanced Parameters ##
