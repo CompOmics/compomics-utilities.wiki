@@ -10,6 +10,7 @@
   * [In Silico Protein Digestion](#in-silico-protein-digestion)
   * [Proteomics Experiments Standardized Customizable Objects](#proteomics-experiments-standardized-customizable-objects)
   * [Automatic Generation of Data Access Code](#automatic-generation-of-data-access-code)
+  * [Mapping Peptides and Sequence Tags against Proteome](#mapping-peptides-and-sequence-tags-against-proteome)
 
 For the complete source code of all demos see the com.compomics.util.examples package.
 
@@ -386,6 +387,18 @@ utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
 ```
 
 The above command line will create a class called TestTableAccessor in the com.compomics.test.db package that can be used to access the data in the tabled named ´testTable´, using the provided user name and password to access the database.
+
+
+## Mapping Peptides and Sequence Tags against Proteome ##
+
+To infer the proteins to a given set of peptides or a sequence tags, utilities provides a peptide mapping tool.
+
+```java
+java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping
+
+Usage:
+        PeptideMapping -[p|t] <InputFasta> <InputPeptide|TagList> <OutputResultList> [<UtilitiesParameterFile>]
+```
 
 [Top of page](#contents)
 
