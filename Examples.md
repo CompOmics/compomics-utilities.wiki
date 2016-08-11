@@ -400,6 +400,31 @@ Usage:
         PeptideMapping -[p|t] <InputFasta> <InputPeptide|TagList> <OutputResultList> [<UtilitiesParameterFile>]
 ```
 
+Example to map peptides:
+
+```java
+java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv result-file.csv
+```
+
+Structure of a peptide list:
+
+```java
+peptidesequence1
+peptidesequence2
+peptidesequence3
+...
+```
+
+Structure of a sequence tag list:
+
+```java
+tagMass1,tagSequence2,tagMass3
+tagMass1,tagSequence2,tagMass3
+tagMass1,tagSequence2,tagMass3
+502.5960,SGLTR,1942.5030
+...
+```
+
 [Top of page](#contents)
 
 ---
