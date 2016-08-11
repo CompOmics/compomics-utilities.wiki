@@ -391,7 +391,7 @@ The above command line will create a class called TestTableAccessor in the com.c
 
 ## Mapping Peptides and Sequence Tags against Proteome ##
 
-To infer the proteins to a given set of peptides or a sequence tags, utilities provides a peptide mapping tool.
+To infer proteins from a given set of peptides or a sequence tags with a given proteome, utilities provides a peptide mapping tool.
 
 ```java
 java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping
