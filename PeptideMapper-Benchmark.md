@@ -34,6 +34,8 @@ All UniProt Proteomes:
 
 
 ## Results ##
-|1|2|
+| Datasets peptides      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
+| ------------- |:------:| :-----:| :-----:| :-----:|
+| Yeast      | 0.057 |0.313 | 2.291 |19.49 |
 
 [1] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
