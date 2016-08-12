@@ -33,13 +33,22 @@ All UniProt Proteomes:
   * fragment tolerance: 0.02Da
 
 
-## Results ##
+## Results - index creating ##
+| Data sets peptides      | time [s] | size [MB] |
+| ------------- |:------:| :-----:|
+| Yeast | 2.55 | 7.02 |
+| Mouse | 6.575 | 22.02 |
+| Human | 7.49 | 26.33 |
+| Metagenomics | 8.81 | 32.38 |
+| All Proteomes | 0.119 | 458.1 |
+
+## Results - mapping ##
 | Data sets peptides      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.041 | 0.206 | 1.385 | 12.018 | 7.028 |
 | Mouse | 0.057 |0.313 | 2.291 |19.49 |
-| Human | 0.056 | 0.403 | 2.297 | 21.35 | \\
-| Metagenomics | 0.058 | 0.262 | 2.094 | 17.71 | \\
-| All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 | \\
+| Human | 0.056 | 0.403 | 2.297 | 21.35 |
+| Metagenomics | 0.058 | 0.262 | 2.094 | 17.71 |
+| All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
 [1] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
