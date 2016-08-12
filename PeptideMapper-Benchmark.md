@@ -15,7 +15,7 @@ Mouse:
   * fragment tolerance: 0.02Da
 
 Human:
-  * size: 
+  * size: 20207 Proteins, 11326153 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications:
   * fragment tolerance: 0.02Da
