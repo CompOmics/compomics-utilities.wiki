@@ -43,7 +43,7 @@ All UniProt Proteomes:
 | All Proteomes | 122.08 | 458.1 |
 
 ## Results - mapping ##
-We took pepitde and sequence tag sets of several sizes (1000, 10000, 100000, 1000000) into account.
+We took pepitde and sequence tag sets of several sizes (1000, 10000, 100000, 1000000) into account and measured the computation time in seconds.
 
 | Data sets peptides      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
