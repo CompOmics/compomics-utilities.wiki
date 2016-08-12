@@ -40,7 +40,7 @@ All UniProt Proteomes:
 | Mouse | 6.575 | 22.02 |
 | Human | 7.49 | 26.33 |
 | Metagenomics | 8.81 | 32.38 |
-| All Proteomes | 0.119 | 458.1 |
+| All Proteomes | 122.08 | 458.1 |
 
 ## Results - mapping ##
 | Data sets peptides      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
