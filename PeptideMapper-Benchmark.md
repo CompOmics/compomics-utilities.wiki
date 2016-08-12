@@ -51,4 +51,12 @@ All UniProt Proteomes:
 | Metagenomics | 0.058 | 0.262 | 2.094 | 17.71 |
 | All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
+| Data sets tags      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
+| ------------- |:------:| :-----:| :-----:| :-----:|
+| Yeast | 0.096 | 0.59 | 3.863 | 33.596 |
+| Mouse | 0.167 | 1.196 | 9.910 | 97.106 |
+| Human | 0.178 | 1.352 | 11.67 | 114.4 |
+| Metagenomics | 0.297 | 1.546 | 12.16 | 119.1 |
+| All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
+
 [1] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
