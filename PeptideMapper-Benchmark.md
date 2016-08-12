@@ -43,9 +43,9 @@ All UniProt Proteomes:
 | All Proteomes | 122.08 | 458.1 |
 
 ## Results - mapping ##
-We took pepitde and sequence tag sets D = {D_1} of several sizes (1000, 10000, 100000, 1000000) into account and measured the computation time in seconds.
+We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1| = 1000, |D2| = 10000, |D3| = 100000, |D4| = 1000000) into account and measured the computation time in seconds.
 
-| Data sets peptides      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
+| Data sets peptides      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.041 | 0.206 | 1.385 | 12.018 | 7.028 |
 | Mouse | 0.057 |0.313 | 2.291 |19.49 |
@@ -53,7 +53,7 @@ We took pepitde and sequence tag sets D = {D_1} of several sizes (1000, 10000, 1
 | Metagenomics | 0.058 | 0.262 | 2.094 | 17.71 |
 | All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
-| Data sets tags      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
+| Data sets tags      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.096 | 0.59 | 3.863 | 33.596 |
 | Mouse | 0.167 | 1.196 | 9.910 | 97.106 |
