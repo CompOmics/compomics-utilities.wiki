@@ -21,13 +21,13 @@ Human:
   * fragment tolerance: 0.02Da
 
 Metaproteomics [1]:
-  * size: 
+  * size: 83721 Proteins, 13851427 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5Da
 
 All UniProt Proteomes:
-  * size: 
+  * size: 551705 Proteins, 197114987 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications: Acetylation of K
   * fragment tolerance: 0.02Da
