@@ -3,13 +3,13 @@ For the following benchmark, we are using an Intel(R) Xeon(R) 2.80GHz quad core 
 ## Datasets and Properties ##
 
 Yeast:
-  * size: 
+  * size: 6721 Proteins, 3025143 AAs
   * fixed modifications:
   * variable modifications:
   * fragment tolerance: 0.02Da
 
 Mouse:
-  * size: 
+  * size: 16813 Proteins, 9474758 AAs
   * fixed modifications: Cabamidomethylation of C
   * variable modifications:
   * fragment tolerance: 0.02Da
