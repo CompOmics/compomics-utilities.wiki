@@ -13,3 +13,21 @@ Mouse:
   * fixed modifications: Cabamidomethylation of C
   * variable modifications:
   * fragment tolerance: 0.02Da
+
+Human:
+  * size: 
+  * fixed modifications: Cabamidomethylation of C, Oxydation of M
+  * variable modifications:
+  * fragment tolerance: 0.02Da
+
+Metaproteomics [1]:
+  * size: 
+  * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
+  * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
+  * fragment tolerance: 0.5Da
+
+All UniProt Proteomes:
+  * size: 
+  * fixed modifications: Cabamidomethylation of C, Oxydation of M
+  * variable modifications: Acetylation of K
+  * fragment tolerance: 0.02Da
