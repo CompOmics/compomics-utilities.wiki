@@ -43,6 +43,8 @@ All UniProt Proteomes:
 | All Proteomes | 122.08 | 458.1 |
 
 ## Results - mapping ##
+We took pepitde and sequence tag sets of several sizes (1000, 10000, 100000, 1000000) into account.
+
 | Data sets peptides      | 1k [s] | 10k [s] | 100k [s] | 1M [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.041 | 0.206 | 1.385 | 12.018 | 7.028 |
