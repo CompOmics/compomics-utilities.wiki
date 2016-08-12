@@ -31,3 +31,6 @@ All UniProt Proteomes:
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications: Acetylation of K
   * fragment tolerance: 0.02Da
+
+
+[1] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
