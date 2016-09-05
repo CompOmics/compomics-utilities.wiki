@@ -21,7 +21,7 @@ Human (July 2015):
   * fragment tolerance: 0.02Da
 
 Metaproteomics [1]:
-  * size 55152 Proteins, 1146330 AAs
+  * size 55152 Proteins, 100955085 AAs
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
   * fragment tolerance: 0.2Da
