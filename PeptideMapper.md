@@ -2,7 +2,7 @@ For the following benchmark, we are using an Intel(R) Xeon(R) 2.80GHz quad core 
 
 ## Datasets and Properties ##
 
-Yeast:
+Yeast (May 2016):
   * size: 6721 Proteins, 3025143 AAs
   * fixed modifications:
   * variable modifications:
@@ -20,19 +20,19 @@ Human (July 2015):
   * variable modifications:
   * fragment tolerance: 0.02Da
 
-Metaproteomics [1]:
+Metaproteomics [1] (January 2013):
   * size 55152 Proteins, 100955085 AAs
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
   * fragment tolerance: 0.2Da
 
-Proteogenomics [2]:
+Proteogenomics [2] (March 2015):
   * size: 83721 Proteins, 13851427 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5Da
 
-All UniProt proteomes:
+All UniProt proteomes (July 2016):
   * size: 551705 Proteins, 197114987 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications: Acetylation of K
