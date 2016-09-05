@@ -20,13 +20,13 @@ Human (July 2015):
   * variable modifications:
   * fragment tolerance: 0.02Da
 
-Metaproteomics [1] (January 2013):
+Metaproteomics (January 2013) [1]:
   * size 55152 Proteins, 100955085 AAs
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
   * fragment tolerance: 0.2Da
 
-Proteogenomics [2] (March 2015):
+Proteogenomics (March 2015) [2]:
   * size: 83721 Proteins, 13851427 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
