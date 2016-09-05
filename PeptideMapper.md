@@ -8,20 +8,20 @@ Yeast:
   * variable modifications:
   * fragment tolerance: 0.02Da
 
-Mouse:
+Mouse (May 2016):
   * size: 16813 Proteins, 9474758 AAs
   * fixed modifications: Cabamidomethylation of C
   * variable modifications:
   * fragment tolerance: 0.02Da
 
-Human:
+Human (July 2015):
   * size: 20207 Proteins, 11326153 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications:
   * fragment tolerance: 0.02Da
 
 Metaproteomics [1]:
-  * size xxx Proteins, xxx AAs
+  * size 55152 Proteins, 1146330 AAs
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
   * fragment tolerance: 0.2Da
@@ -32,7 +32,7 @@ Proteogenomics [2]:
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5Da
 
-All UniProt Proteomes:
+All UniProt proteomes:
   * size: 551705 Proteins, 197114987 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications: Acetylation of K
