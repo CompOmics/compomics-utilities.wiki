@@ -21,6 +21,12 @@ Human:
   * fragment tolerance: 0.02Da
 
 Metaproteomics [1]:
+  * size xxx Proteins, xxx AAs
+  * fixed modifications: Carbamidomethylation of C
+  * variable modifications: : Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
+  * fragment tolerance: 0.2Da
+
+Proteoproteomics [2]:
   * size: 83721 Proteins, 13851427 AAs
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
@@ -61,4 +67,5 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Metagenomics | 0.297 | 1.546 | 12.16 | 119.1 |
 | All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
 
-[1] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
+
+[2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
