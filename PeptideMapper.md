@@ -45,7 +45,7 @@ All UniProt proteomes (July 2016):
 | Yeast | 2.55 | 7.02 |
 | Mouse | 6.575 | 22.02 |
 | Human | 7.49 | 26.33 |
-| Metagenomics | | |
+| Metagenomics | 58.35 | 238.7 |
 | Proteogenomics | 8.81 | 32.38 |
 | All Proteomes | 122.08 | 458.1 |
 
@@ -57,7 +57,7 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Yeast | 0.041 | 0.206 | 1.385 | 12.018 | 7.028 |
 | Mouse | 0.057 |0.313 | 2.291 |19.49 |
 | Human | 0.056 | 0.403 | 2.297 | 21.35 |
-| Metagenomics | | | | |
+| Metagenomics | 0.224 | 1.547 | 13.49 | 134.5 |
 | Proteogenomics | 0.058 | 0.262 | 2.094 | 17.71 |
 | All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
@@ -66,7 +66,7 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Yeast | 0.096 | 0.59 | 3.863 | 33.596 |
 | Mouse | 0.167 | 1.196 | 9.910 | 97.106 |
 | Human | 0.178 | 1.352 | 11.67 | 114.4 |
-| Metagenomics | | | | |
+| Metagenomics | 3.978 | 36.48 | 324.4 | 3154 |
 | Proteogenomics | 0.297 | 1.546 | 12.16 | 119.1 |
 | All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
 
