@@ -3,37 +3,37 @@ For the following benchmark, we are using an Intel(R) Xeon(R) 2.80GHz quad core 
 ## Datasets and Properties ##
 
 Yeast (May 2016):
-  * size: 6721 Proteins, 3025143 AAs
+  * size: 6721 Proteins, 3025143 residues, 0 X residues containing
   * fixed modifications:
   * variable modifications:
   * fragment tolerance: 0.02Da
 
 Mouse (May 2016):
-  * size: 16813 Proteins, 9474758 AAs
+  * size: 16813 Proteins, 9474758 residues, 79 X residues containing
   * fixed modifications: Cabamidomethylation of C
   * variable modifications:
   * fragment tolerance: 0.02Da
 
 Human (July 2015):
-  * size: 20207 Proteins, 11326153 AAs
+  * size: 20207 Proteins, 11326153 residues, 670 X residues containing
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications:
   * fragment tolerance: 0.02Da
 
 Metaproteomics (January 2013) [1]:
-  * size 55152 Proteins, 100955085 AAs
+  * size 55152 Proteins, 100955085 residues, 2561698 X residues containing
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
   * fragment tolerance: 0.2Da
 
 Proteogenomics (March 2015) [2]:
-  * size: 83721 Proteins, 13851427 AAs
+  * size: 83721 Proteins, 13851427 residues, 0 X residues containing
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5Da
 
 All UniProt proteomes (July 2016):
-  * size: 551705 Proteins, 197114987 AAs
+  * size: 551705 Proteins, 197114987 residues, 8027 X residues containing
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications: Acetylation of K
   * fragment tolerance: 0.02Da
