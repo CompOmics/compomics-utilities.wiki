@@ -70,5 +70,5 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Proteogenomics | 0.297 | 1.546 | 12.16 | 119.1 |
 | All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
 
-[1] [Tanca et al: PLoS ONE. 22013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
+[1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
 [2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
