@@ -1,5 +1,6 @@
 # PeptideMapper
 
+
 # Efficient Amino Acid Sequence Mapping #
 
 PeptideMapper is a lightweight and efficient application for the mapping of amino acid sequences onto protein databases. It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried. We implemented queries for peptide sequences as well as sequence tags, alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms. PeptideMapper can be used standalone in command line or integrated as dependency to other applications. For command line options, please refer to the [PeptideMapperCLI wiki page] (https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
@@ -12,6 +13,56 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
 
 ## Methods ##
 
+### Database Index Creation ###
+The first step is to prepare the proteome by creating one string with the
+pattern: /protein1/protein2/…/proteinn/ where proteini is the ith protein
+seqence in the given database and / a separation character preventing
+the mapping of peptides on two consecutive proteins. Accordingly, we
+compute the suffix array (SA) (Manber and Myers, 1990) of the complete
+proteome using divsufsort1, which is to date the fastest suffix array
+construction algorithm. Subsequently, the Burrows and Wheeler (1994)
+transform (BWT) is computed and stored in a wavelet tree (WT) data
+structure (Grossi et al., 2003) for fast rank queries. Only the 22 amino
+acid characters, the four characters for amino acid groups and ’/’ complete
+the alphabet  for the WT. To save memory, the WT is built according to
+a corresponding entropy-coded tree (Huffman, 1952) built of the number
+of occurrences of every character. Additionally, the UniProt accession
+numbers are stored for every protein. We implemented an efficient
+function querying all character occurrences within a substring in O()
+where  = jj. The SA is necessary to retrieve the starting positions of
+the mapped peptides within a protein. To save memory, we sample the SA
+and can retrieve the missing entries by using the last-to-front (LF)-mapping
+function (Ferragina and Manzini, 2000) on the BWT. For both peptide and
+sequence tag mapping, we utilize the backward search (Ferragina and
+Manzini, 2000) which finds all occurrences of pattern P in text T inO(p)
+where p = jPj.
+
+### Peptide Mapping ###
+To manage ambiguous AAs and AAs with indistinguishable mass, we first
+split peptides into their AAs and create a set of possible AAs at each
+position, e.g., ATDWIRK ! fA; Xg; fT; Xg; fD; B; Xg; fW; Xg; fI; L;
+J; Xg; fR; Xg; fK; Xg. Theoretically, for this small example, we should
+map all possible 384 combinations, but with a dynamic programming
+approach we omit mapping of combinations containing prefixes we
+previously discarded. The result is a set of ranges within the suffix array
+indicating matches which can be back calculated to the actual positions in
+the corresponding proteins. Having the position, we retrieve the accession
+number that completes all necessary data for further post-processing.
+
+### SequenceTag Mapping ###
+When starting to map a mass against a proteome, a combinatorial explosion
+would occur. Therefore, it is reasonable to start the mapping with the
+peptide sequence as described in the previous paragraph. For this example,
+a tag has the following patternm1􀀀s􀀀m2. Having mapped sequence s,
+we try to map the tag mass m1. Therefore, we extend s with all possible
+predecessors of s according to the proteome receiving a set of s0. For
+every s0 we are storing the current mass. This provides an easy inclusion
+of modified AAs with alternated masses. When some s0 has reached m1
+after several iterations of extension, s0 will be kept or discarded if the
+current mass exceeds m1 plus a given tolerance mass. Since we have to
+extend s0 in the opposite direction for m2, we also compute an index for
+the reversed proteome. Having extended s0 so that it fits the tag, all proteins
+it appears in as well as the corresponding starting positions are inferred.
 
 ## Performance ##
 
