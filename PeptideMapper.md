@@ -1,6 +1,23 @@
+# PeptideMapper
+
+# Efficient Amino Acid Sequence Mapping #
+
+PeptideMapper is a lightweight and efficient application for the mapping of amino acid sequences onto protein databases. It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried. We implemented queries for peptide sequences as well as sequence tags, alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms. PeptideMapper can be used standalone in command line or integrated as dependency to other applications. For command line options, please refer to the [PeptideMapperCLI wiki page] (https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
+
+  * [Methods](#methods)
+  * [Performance](#performance)
+  * [Troubleshooting](#troubleshooting)
+
+---
+
+## Methods ##
+
+
+## Performance ##
+
 For the following benchmark, we are using an Intel(R) Xeon(R) 2.80GHz quad core desktop computer with 16GB RAM. Remark that only one core is used for the performance tests, since the task of mapping independent peptides against a proteome is embarrassingly parallel where the computation time can almost be devided by the number of used cores.
 
-## Datasets and Properties ##
+### Datasets and Properties ###
 
 Yeast (May 2016):
   * size: 6721 Proteins, 3025143 residues, 0 X residues containing
@@ -39,7 +56,7 @@ All UniProt proteomes (July 2016):
   * fragment tolerance: 0.02Da
 
 
-## Results - index creating ##
+### Results - index creation ###
 | Data sets peptides      | time [s] | size [MB] |
 | ------------- |:------:| :-----:|
 | Yeast | 2.55 | 7.02 |
@@ -49,7 +66,7 @@ All UniProt proteomes (July 2016):
 | Proteogenomics | 8.81 | 32.38 |
 | All Proteomes | 122.08 | 458.1 |
 
-## Results - mapping ##
+### Results - mapping ###
 We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1| = 1000, |D2| = 10000, |D3| = 100000, |D4| = 1000000) into account and measured the computation time in seconds.
 
 | Data sets peptides      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
@@ -72,3 +89,7 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 
 [1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
 [2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
+
+## Troubleshooting ##
+
+Should you encounter any issue with the usage of PeptideMapper, please create a new entry in the [issue tracker] (https://github.com/compomics/compomics-utilities/issues).
