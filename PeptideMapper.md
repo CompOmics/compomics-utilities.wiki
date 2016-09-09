@@ -64,6 +64,7 @@ extend s0 in the opposite direction for m2, we also compute an index for
 the reversed proteome. Having extended s0 so that it fits the tag, all proteins
 it appears in as well as the corresponding starting positions are inferred.
 
+
 ## Performance ##
 
 For the following benchmark, we are using an Intel(R) Xeon(R) 2.80GHz quad core desktop computer with 16GB RAM. Remark that only one core is used for the performance tests, since the task of mapping independent peptides against a proteome is embarrassingly parallel where the computation time can almost be devided by the number of used cores.
@@ -140,6 +141,7 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 
 [1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
 [2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
+
 
 ## Troubleshooting ##
 
