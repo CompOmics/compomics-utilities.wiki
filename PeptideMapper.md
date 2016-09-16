@@ -14,21 +14,21 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
 The first step is to prepare the protein sequences by creating one string with the
 pattern: _/protein<sub>1</sub>/protein<sub>2</sub>/…/protein<sub>n</sub>/_ where _protein<sub>i</sub>_ is the i<sup>th</sup> protein sequence in the given database and '/' a separation character preventing
 the mapping of peptides on two consecutive proteins. Accordingly, we
-compute the suffix array (SA) [\[1\]](#References) of the complete
+compute the suffix array (SA) [\[1\]](#references) of the complete
 proteome using [divsufsort](https://github.com/y-256/libdivsufsort), chosen for its [performance](https://github.com/y-256/libdivsufsort/blob/wiki/SACA_Benchmarks.md). Subsequently, the Burrows and Wheeler
-transform (BWT) [\[2\]](#References) is computed and stored in a wavelet tree (WT) data
-structure [\[3\]](#References) for fast rank queries. Only the 22 amino
+transform (BWT) [\[2\]](#references) is computed and stored in a wavelet tree (WT) data
+structure [\[3\]](#references) for fast rank queries. Only the 22 amino
 acid characters, the four characters for amino acid combinations and '/' complete
 the alphabet _&Epsilon;_ for the WT. To save memory, the WT is constructed according to
-a corresponding entropy-coded tree [\[4\]](#References) built of the number
+a corresponding entropy-coded tree [\[4\]](#references) built of the number
 of occurrences of every character. Additionally, the accession
 numbers extracted from the header are stored for every protein. We implemented an efficient
 function querying all character occurrences within a substring in _O_(_&sigma;_)
 where _&sigma;_=|_&Epsilon;_|. The SA is necessary to retrieve the starting positions of
 the mapped peptides within a protein. To save memory, we sample the SA
 and can retrieve the missing entries by using the last-to-front (LF)-mapping
-function [\[5\]](#References) on the BWT. For both peptide and
-sequence tag mapping, we utilize the backward search [\[5\]](#References) which finds all occurrences of a pattern _P_ in a text _T_ in _O_(_p_) where _p_ = |_P_|.
+function [\[5\]](#references) on the BWT. For both peptide and
+sequence tag mapping, we utilize the backward search [\[5\]](#references) which finds all occurrences of a pattern _P_ in a text _T_ in _O_(_p_) where _p_ = |_P_|.
 
 ### Peptide Mapping ###
 To manage ambiguous amino acids and amino acids with indistinguishable mass, we first
@@ -73,13 +73,13 @@ Human (July 2015):
   * variable modifications:
   * fragment tolerance: 0.02 Da
 
-Proteogenomics (March 2015) [\[6\]](#References):
+Proteogenomics (March 2015) [\[6\]](#references):
   * size: 83,721 Proteins, 13,851,427 residues, 0 _X_ residues
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5 Da
 
-Metaproteomics (January 2013) [\[7\]](#References):
+Metaproteomics (January 2013) [\[7\]](#references):
   * size 55,152 Proteins, 100,955,085 residues, 2,561,698 _X_ residues
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
