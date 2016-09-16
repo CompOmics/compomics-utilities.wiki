@@ -22,7 +22,7 @@ Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
 
 ---
 
-## Usage Examples ##
+## Examples ##
 
   * [Spectrum Panel](#spectrum-panel)
   * [Chromatogram Panel](#chromatogram-panel)
@@ -113,7 +113,7 @@ To remove a reference area:
 spectrumPanel.removeReferenceAreaXAxis("1");
 ```
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
 
@@ -143,7 +143,7 @@ To use the ChromatogramPanel in your project do the following:
 
 Reference areas can be added to the ChromatogramPanel in the same way as for [SpectrumPanels](#spectrum-panel).
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
 
@@ -208,7 +208,7 @@ To use the ChromatogramPanel in your project do the following:
 
 Reference areas can be added to the IsotopicDistributionPanel in the same way as for [SpectrumPanels](#spectrum-panel).
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
 
@@ -263,7 +263,7 @@ To use the In Silico Protein Digestion in your project do the following:
 
 ```
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
 
@@ -379,7 +379,7 @@ It is possible to save/open compomics experiments. This is achieved by the seria
 
 ```
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
 
@@ -405,7 +405,7 @@ utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
 The above command line will create a class called TestTableAccessor in the com.compomics.test.db package that can be used to access the data in the tabled named ´testTable´, using the provided user name and password to access the database.
 
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
 
@@ -433,7 +433,7 @@ It is often necessary to map amino acid sequences to a protein database. This ca
 The above code requires the following objects.
 
 | Object                 | Class        | Description                                                                    |
-| ---------------------- |:------------:| ------------------------------------------------------------------------------ |
+| ---------------------- | ------------ | ------------------------------------------------------------------------------ |
 | fastaFile | [File](https://docs.oracle.com/javase/7/docs/api/java/io/File.html) | File containing the protein sequences in the fasta format. |
 | waitingHandler | [WaitingHandler](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/waiting/WaitingHandler.java) | A waiting handler, see some implementations [here](https://github.com/compomics/compomics-utilities/tree/master/src/main/java/com/compomics/util/gui/waiting/waitinghandlers). Ignored if null. |
 | ptmSettings | [PtmSettings](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/identification_parameters/PtmSettings.java) | The PTM settings to use. |
@@ -443,6 +443,6 @@ The above code requires the following objects.
 | tag | [Tag](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/amino_acid_tags/Tag.java) | An amino acid sequence tag. |
 | tolerance | double | The mass tolerance to use for the mass gaps mapping. |
 
-[Top of page](#contents)
+[Top of page](#examples)
 
 ---
