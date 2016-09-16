@@ -36,7 +36,7 @@ sequence tag mapping, we utilize the backward search [5] which finds all occurre
 ### Peptide Mapping ###
 To manage ambiguous amino acids and amino acids with indistinguishable mass, we first
 split peptides into their constituent amino acids and create a set of possible amino acids at each
-position. _E.g._, ATDWIRK &rarr; {A,X}{T,X}{D,B,X}{W,X}{I,L,J,X}{R,X}{K,X}. Theoretically, for this small example, we would need to
+position. _E.g._, ATDWIRK &rarr; {A,X}{T,X}{D,B,X}{W,X}{I,L,J,X}{R,X}{K,X}. Theoretically, for this short peptide, we would need to
 map all possible 384 combinations, but using a dynamic programming
 approach we omit mapping of combinations containing prefixes we
 previously discarded. The result is a set of ranges within the suffix array
@@ -44,21 +44,13 @@ indicating matches that can be back calculated to the actual positions in
 the corresponding proteins. Having the position, we retrieve the accession
 number that completes all necessary data for further processing.
 
-### SequenceTag Mapping ###
-When starting to map a mass against a proteome, a combinatorial explosion
-would occur. Therefore, it is reasonable to start the mapping with the
-peptide sequence as described in the previous paragraph. For this example,
-a tag has the following patternm1􀀀s􀀀m2. Having mapped sequence s,
-we try to map the tag mass m1. Therefore, we extend s with all possible
-predecessors of s according to the proteome receiving a set of s0. For
-every s0 we are storing the current mass. This provides an easy inclusion
-of modified AAs with alternated masses. When some s0 has reached m1
-after several iterations of extension, s0 will be kept or discarded if the
-current mass exceeds m1 plus a given tolerance mass. Since we have to
-extend s0 in the opposite direction for m2, we also compute an index for
-the reversed proteome. Having extended s0 so that it fits the tag, all proteins
-it appears in as well as the corresponding starting positions are inferred.
+### Sequence Tag Mapping ###
+_Sequence Tags_ are defined as alternating series of masses and sequences of amino acids. They can be inferred from spectra using sequence tag algorithms or _de novo_ sequencing tools. A simple example is a tag of the following pattern _m<sub>1</sub>-s-m<sub>2</sub>_, where _m<sub>i</sub>_ is a mass and _s_ a partial peptide sequence. Having mapped _s_ as described previously, we try to map the mass _m<sub>1</sub>_. Therefore, we extend _s_ with all possible
+preceding sequences in the database creating a set of sequences _s'_. For
+every sequence in _s'_, we store a nominal mass based on the individual amino acid masses and fixed modifications provided. We compute alternative possible masses based on the variable modifications. A sequence in _s'_ is kept when reaching _m<sub>1</sub>_ making a new set of sequences _s"_, and discarded if the nominal mass exceeds _m<sub>1</sub>_ plus a given tolerance mass. Subsequently, we extend every sequence in _s"_ with its possible following amino acids as done previously until reaching _m<sub>2</sub>_. Since this extension is conducted in the opposite direction, we also compute an index for the reversed protein sequences. Having extended _s_ to all sequences matching the tag, all proteins
+it appears in as well as the corresponding starting positions are returned.
 
+---
 
 ## Performance ##
 
@@ -134,15 +126,17 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Metaproteomics | 3.978 | 36.48 | 324.4 | 3154 |
 | All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
 
+---
+
+## Troubleshooting ##
+
+Should you encounter any issue with the usage of PeptideMapper, please create a new entry in the [issue tracker] (https://github.com/compomics/compomics-utilities/issues).
+
+
 [1] [Manber and Myers, 1990](suffix array)
 [2] [Burrows and Wheeler, 1994](BWT)
 [3] [Grossi et al., 2003](Wavelet tree)
 [4] [Huffman, 1952](Entropy coded tree)
 [5] [Ferragina and Manzini, 2000](LF-mapping)
-[1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)
-[2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
-
-
-## Troubleshooting ##
-
-Should you encounter any issue with the usage of PeptideMapper, please create a new entry in the [issue tracker] (https://github.com/compomics/compomics-utilities/issues).
+[6] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)
+[7] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
