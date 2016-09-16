@@ -94,7 +94,7 @@ All UniProt proteomes concatenated (July 2016):
 For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of different sizes (|D1| = 1,000, |D2| = 10,000, |D3| = 100,000, |D4| = 1,000,000) were created by extracting peptides and tags at random positions in the database. 
 
 ### Results - Index Creation ###
-| Data sets peptides      | time [s] | size [MB] |
+| Database      | time [s] | size [MB] |
 | ------------- |:------:| :-----:|
 | Yeast | 2.55 | 7.02 |
 | Mouse | 6.575 | 22.02 |
@@ -103,9 +103,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 | Metagenomics | 58.35 | 238.7 |
 | All Proteomes | 122.08 | 458.1 |
 
-### Results - Mapping Time ###
+### Results - Peptide Mapping Time ###
 
-| Peptides      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
+| Database      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.041 | 0.206 | 1.385 | 12.018 | 7.028 |
 | Mouse | 0.057 |0.313 | 2.291 |19.49 |
@@ -114,7 +114,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 | Metaproteomics | 0.224 | 1.547 | 13.49 | 134.5 |
 | All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
-| Tags      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
+### Results - Sequence Tags Mapping Time ###
+
+| Database      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.096 | 0.59 | 3.863 | 33.596 |
 | Mouse | 0.167 | 1.196 | 9.910 | 97.106 |
