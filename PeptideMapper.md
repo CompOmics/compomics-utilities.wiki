@@ -17,11 +17,10 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
 The first step is to prepare the protein sequences by creating one string with the
 pattern: _/protein<sub>1</sub>/protein<sub>2</sub>/…/protein<sub>n</sub>/_ where _protein<sub>i</sub>_ is the i<sup>th</sup> protein seqence in the given database and _/_ a separation character preventing
 the mapping of peptides on two consecutive proteins. Accordingly, we
-compute the suffix array (SA) (Manber and Myers, 1990) of the complete
-proteome using divsufsort1, which is to date the fastest suffix array
-construction algorithm. Subsequently, the Burrows and Wheeler (1994)
-transform (BWT) is computed and stored in a wavelet tree (WT) data
-structure (Grossi et al., 2003) for fast rank queries. Only the 22 amino
+compute the suffix array (SA) [1] of the complete
+proteome using [divsufsort](https://github.com/y-256/libdivsufsort). Subsequently, the Burrows and Wheeler
+transform (BWT) [2] is computed and stored in a wavelet tree (WT) data
+structure [3] for fast rank queries. Only the 22 amino
 acid characters, the four characters for amino acid groups and ’/’ complete
 the alphabet  for the WT. To save memory, the WT is built according to
 a corresponding entropy-coded tree (Huffman, 1952) built of the number
@@ -138,7 +137,10 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Metaproteomics | 3.978 | 36.48 | 324.4 | 3154 |
 | All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
 
-[1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
+[1] [Manber and Myers, 1990](suffix array)
+[2] [Burrows and Wheeler, 1994](BWT)
+[3] [Grossi et al., 2003](Wavelet tree)
+[1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)
 [2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
 
 
