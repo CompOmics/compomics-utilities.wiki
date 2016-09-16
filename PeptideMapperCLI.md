@@ -4,13 +4,17 @@
 
 ---
 
-## General Command Line
+## Command Line ##
+
+[[PeptideMapper]] is distributed in the compomics-utilities package. PeptideMapperCLI can be run from the utilities jar file as detailed below.
 
 ```java
 java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -[p|t] <InputFasta> <InputList> <OutputResultList> [<UtilitiesParameterFile>]
 ```
 Please replace _X.Y.Z_ by the version used, _e.g._ 4.7.2.
 
+
+### Command Line Options ###
 
 | Option                 | Value        | Description                                                                    |
 | ---------------------- |:------------:| ------------------------------------------------------------------------------ |
