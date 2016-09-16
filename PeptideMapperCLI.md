@@ -11,13 +11,13 @@ java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protei
 ```
 
 
-| Option                 | Value        | Description                                                        |
-| ---------------------- |:------------:| ------------------------------------------------------------------ |
-| p\|t                   | 'p' or 't'   | Type of mapping, _p_ for peptide sequences, _t_ for sequence tags  |
-| InputFasta             | Path to File | Path to a fasta file containing the protein sequences              |
-| InputList              | Path to File | Path to a file containing the input sequences or tags              |
-| OutputResultList       | Path to File | Path to a file where to store the result of the mapping            |
-| UtilitiesParameterFile | Path to File | Path to a file containing the identification parameters            |
+| Option                 | Value        | Description                                                                    |
+| ---------------------- |:------------:| ------------------------------------------------------------------------------ |
+| p\|t                   | 'p' or 't'   | Type of mapping, _p_ for peptide sequences, _t_ for sequence tags (Mandatory). |
+| InputFasta             | Path to File | Path to a fasta file containing the protein sequences (Mandatory).             |
+| InputList              | Path to File | Path to a file containing the input sequences or tags.                         |
+| OutputResultList       | Path to File | Path to a file where to store the result of the mapping.                       |
+| UtilitiesParameterFile | Path to File | Path to a file containing the identification parameters.                       |
 
 <br>
 ## Supported Formats ##
