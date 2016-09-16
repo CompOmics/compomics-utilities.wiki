@@ -431,7 +431,7 @@ It is often necessary to map amino acid sequences to a protein database. This ca
 
 ```
 
-The above code requires the following objects.
+The above code uses the following objects:
 
 | Object                 | Class        | Description                                                                    |
 | ---------------------- | ------------ | ------------------------------------------------------------------------------ |
