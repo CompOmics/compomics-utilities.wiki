@@ -431,15 +431,16 @@ It is often necessary to map amino acid sequences to a protein database. This ca
 ```
 
 The above code requires the following objects.
+
 | Object                 | Class        | Description                                                                    |
 | ---------------------- |:------------:| ------------------------------------------------------------------------------ |
 | fastaFile | [File](https://docs.oracle.com/javase/7/docs/api/java/io/File.html) | File containing the protein sequences in the fasta format. |
-| waitingHandler | [WaitingHandler](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/waiting/WaitingHandler.java) | A waiting handler, see some implementations [here](https://github.com/compomics/compomics-utilities/tree/master/src/main/java/com/compomics/util/gui/waiting/waitinghandlers). Ignored if null.|
+| waitingHandler | [WaitingHandler](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/waiting/WaitingHandler.java) | A waiting handler, see some implementations [here](https://github.com/compomics/compomics-utilities/tree/master/src/main/java/com/compomics/util/gui/waiting/waitinghandlers). Ignored if null. |
 | ptmSettings | [PtmSettings](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/identification_parameters/PtmSettings.java) | The PTM settings to use. |
 | peptideVariantsPreferences | [PeptideVariantsPreferences](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/preferences/PeptideVariantsPreferences.java) | Peptide variants to consider. For no variants use PeptideVariantsPreferences.getNoVariantPreferences(). |
 | sequence | [String](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html) | A peptide sequence as String. |
 | sequenceMatchingPreferences| [SequenceMatchingPreferences](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/preferences/SequenceMatchingPreferences.java) | The sequence matching preferences. For identical string matching use _SequenceMatchingPreferences.getStringMatching()_, for amino acid matching use _SequenceMatchingPreferences.getDefaultSequenceMatching()_. |
-| tag| [Tag](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/amino_acid_tags/Tag.java) | An amino acid sequence tag. |
+| tag | [Tag](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/amino_acid_tags/Tag.java) | An amino acid sequence tag. |
 | tolerance | double | The mass tolerance to use for the mass gaps mapping. |
 
 [Top of page](#contents)
