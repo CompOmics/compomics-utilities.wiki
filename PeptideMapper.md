@@ -3,7 +3,7 @@
 
 # Efficient Amino Acid Sequence Mapping #
 
-PeptideMapper is a lightweight and efficient application for the mapping of amino acid sequences onto protein databases. It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried. We implemented queries for peptide sequences as well as sequence tags, alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms. PeptideMapper can be used standalone in command line or integrated as dependency to other applications. For command line options, please refer to the [PeptideMapperCLI wiki page] (https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
+PeptideMapper is a lightweight and efficient application for the mapping of amino acid sequences onto protein databases. It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried. We implemented queries for peptide sequences as well as sequence tags (alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms). PeptideMapper can be used standalone in command line or integrated as dependency to other applications. For command line options, please refer to the [PeptideMapperCLI wiki page] (https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
 
   * [Methods](#methods)
   * [Performance](#performance)
@@ -14,9 +14,8 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
 ## Methods ##
 
 ### Database Index Creation ###
-The first step is to prepare the proteome by creating one string with the
-pattern: /protein1/protein2/…/proteinn/ where proteini is the ith protein
-seqence in the given database and / a separation character preventing
+The first step is to prepare the protein sequences by creating one string with the
+pattern: _/protein<sub>1</sub>/protein<sub>2</sub>/…/protein<sub>n</sub>/_ where _protein<sub>i</sub>_ is the i<sup>th</sup> protein seqence in the given database and _/_ a separation character preventing
 the mapping of peptides on two consecutive proteins. Accordingly, we
 compute the suffix array (SA) (Manber and Myers, 1990) of the complete
 proteome using divsufsort1, which is to date the fastest suffix array
