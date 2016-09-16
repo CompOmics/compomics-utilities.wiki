@@ -10,7 +10,6 @@
 java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -[p|t] <InputFasta> <InputList> <OutputResultList> [<UtilitiesParameterFile>]
 ```
 
-## Command Line Options
 
 | Option                 | Value        | Description                                                        |
 | ---------------------- |:------------:| ------------------------------------------------------------------ |
