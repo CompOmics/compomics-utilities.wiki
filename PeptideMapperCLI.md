@@ -2,10 +2,9 @@
 
 [[PeptideMapper]] can be used to map sequences and sequence tags to a database of protein sequences. This wiki page describes its command line usage.
 
-  * [Command Line](#command_line)
-  * [Performance](#performance)
-  * [Troubleshooting](#troubleshooting)
-  * [References](#references)
+  * [Command Line](#command-line)
+  * [Supported Formats](#supported-formats)
+  * [Example](#example)
 
 ---
 
@@ -18,9 +17,7 @@ java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protei
 ```
 Please replace _X.Y.Z_ by the version used, _e.g._ 4.7.2.
 
-
-### Command Line Options ###
-
+### Options ###
 | Option                 | Value        | Description                                                                    |
 | ---------------------- |:------------:| ------------------------------------------------------------------------------ |
 | p\|t                   | 'p' or 't'   | Type of mapping, _p_ for peptide sequences, _t_ for sequence tags. (Mandatory) |
@@ -58,7 +55,7 @@ Sequence tags should be provided in a text file, one tag per line, with the tag 
 The parameters file should be in the json format. Parameters files can be generated using the [[IdentificationParametersCLI]].
 
 <br>
-## Examples ##
+## Example ##
 
 Example to map a peptide list to a fasta file:
 
