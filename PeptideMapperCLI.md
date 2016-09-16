@@ -2,6 +2,11 @@
 
 [[PeptideMapper]] can be used to map sequences and sequence tags to a database of protein sequences. This wiki page describes its command line usage.
 
+  * [Command Line](#command_line)
+  * [Performance](#performance)
+  * [Troubleshooting](#troubleshooting)
+  * [References](#references)
+
 ---
 
 ## Command Line ##
