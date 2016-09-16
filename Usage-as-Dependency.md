@@ -428,6 +428,7 @@ It is often necessary to map amino acid sequences to a protein database. This ca
     // Map a sequence tag to the protein sequences
     ArrayList<PeptideProteinMapping> proteinMapping = peptideMapper.getProteinMapping(tag, null, sequenceMatchingPreferences, tolerance);
 
+
 ```
 
 The above code requires the following objects.
