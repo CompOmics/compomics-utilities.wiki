@@ -133,18 +133,12 @@ Should you encounter any issue with the usage of PeptideMapper, please create a 
 
 ## References ##
 
-[1] [Manber and Myers, _1st Annual ACM-SIAM Symposium on Discrete Algorithms_, 1990](http://epubs.siam.org/doi/abs/10.1137/0222058)
-
+[1] [Manber and Myers, _1st Annual ACM-SIAM Symposium on Discrete Algorithms_, 1990](http://epubs.siam.org/doi/abs/10.1137/0222058)<br>
 [2] [Burrows and Wheeler, _Technical report, Digital Equipment
-Corporation_, 1994](http://www.hpl.hp.com/techreports/Compaq-DEC/SRC-RR-124.pdf)
-
+Corporation_, 1994](http://www.hpl.hp.com/techreports/Compaq-DEC/SRC-RR-124.pdf)<br>
 [3] [Grossi et al., _Proceedings of the Fourteenth Annual_
-_ACM-SIAM Symposium on Discrete Algorithms_, 2003](http://dl.acm.org/citation.cfm?id=644108.644250)
-
-[4] [Huffman, _Proceedings of the Institute of Radio Engineers_, 1952](https://www.ic.tu-berlin.de/fileadmin/fg121/Source-Coding_WS12/selected-readings/10_04051119.pdf)
-
-[5] [Ferragina and Manzini, _Proceedings of the 41st Annual Symposium on Foundations of Computer Science_, 2000](https://people.unipmn.it/manzini/papers/focs00draft.pdf)
-
-[6] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)
-
-[7] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
+_ACM-SIAM Symposium on Discrete Algorithms_, 2003](http://dl.acm.org/citation.cfm?id=644108.644250)<br>
+[4] [Huffman, _Proceedings of the Institute of Radio Engineers_, 1952](https://www.ic.tu-berlin.de/fileadmin/fg121/Source-Coding_WS12/selected-readings/10_04051119.pdf)<br>
+[5] [Ferragina and Manzini, _Proceedings of the 41st Annual Symposium on Foundations of Computer Science_, 2000](https://people.unipmn.it/manzini/papers/focs00draft.pdf)<br>
+[6] [Tanca et al, _PLoS ONE_, 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
+[7] [Crappé et al, _Nucleic Acids Research_, 2014](http://nar.oxfordjournals.org/content/43/5/e29.long)<br>
