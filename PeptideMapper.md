@@ -22,28 +22,27 @@ proteome using [divsufsort](https://github.com/y-256/libdivsufsort), chosen for 
 transform (BWT) [2] is computed and stored in a wavelet tree (WT) data
 structure [3] for fast rank queries. Only the 22 amino
 acid characters, the four characters for amino acid combinations and '/' complete
-the alphabet _&Epsilon_; for the WT. To save memory, the WT is constructed according to
+the alphabet _&Epsilon;_ for the WT. To save memory, the WT is constructed according to
 a corresponding entropy-coded tree [4] built of the number
-of occurrences of every character. Additionally, the [UniProt](uniprot.org) accession
+of occurrences of every character. Additionally, the [Uniprot](uniprot.org) accession
 numbers are stored for every protein. We implemented an efficient
 function querying all character occurrences within a substring in _O_(_&sigma;_)
 where _&sigma;_=|_&Epsilon;_|. The SA is necessary to retrieve the starting positions of
 the mapped peptides within a protein. To save memory, we sample the SA
 and can retrieve the missing entries by using the last-to-front (LF)-mapping
 function [5] on the BWT. For both peptide and
-sequence tag mapping, we utilize the backward search [5] which finds all occurrences of a pattern _P_ in a text _T_ in _O_(_p_) where _p_ = |P|.
+sequence tag mapping, we utilize the backward search [5] which finds all occurrences of a pattern _P_ in a text _T_ in _O_(_p_) where _p_ = |_P_|.
 
 ### Peptide Mapping ###
-To manage ambiguous AAs and AAs with indistinguishable mass, we first
-split peptides into their AAs and create a set of possible AAs at each
-position, e.g., ATDWIRK ! fA; Xg; fT; Xg; fD; B; Xg; fW; Xg; fI; L;
-J; Xg; fR; Xg; fK; Xg. Theoretically, for this small example, we should
-map all possible 384 combinations, but with a dynamic programming
+To manage ambiguous amino acids and amino acids with indistinguishable mass, we first
+split peptides into their constituent amino acids and create a set of possible amino acids at each
+position. _E.g._, `ATDWIRK &rarr; {A,X},{T,X},{D,B,X},{W,X},{I,L,J,X},{R,X},{K,X}`. Theoretically, for this small example, we would need to
+map all possible 384 combinations, but using a dynamic programming
 approach we omit mapping of combinations containing prefixes we
 previously discarded. The result is a set of ranges within the suffix array
-indicating matches which can be back calculated to the actual positions in
+indicating matches that can be back calculated to the actual positions in
 the corresponding proteins. Having the position, we retrieve the accession
-number that completes all necessary data for further post-processing.
+number that completes all necessary data for further processing.
 
 ### SequenceTag Mapping ###
 When starting to map a mass against a proteome, a combinatorial explosion
