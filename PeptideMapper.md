@@ -15,25 +15,23 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
 
 ### Database Index Creation ###
 The first step is to prepare the protein sequences by creating one string with the
-pattern: _/protein<sub>1</sub>/protein<sub>2</sub>/…/protein<sub>n</sub>/_ where _protein<sub>i</sub>_ is the i<sup>th</sup> protein seqence in the given database and _/_ a separation character preventing
+pattern: _/protein<sub>1</sub>/protein<sub>2</sub>/…/protein<sub>n</sub>/_ where _protein<sub>i</sub>_ is the i<sup>th</sup> protein sequence in the given database and '/' a separation character preventing
 the mapping of peptides on two consecutive proteins. Accordingly, we
 compute the suffix array (SA) [1] of the complete
-proteome using [divsufsort](https://github.com/y-256/libdivsufsort). Subsequently, the Burrows and Wheeler
+proteome using [divsufsort](https://github.com/y-256/libdivsufsort), chosen for its [performance](https://github.com/y-256/libdivsufsort/blob/wiki/SACA_Benchmarks.md). Subsequently, the Burrows and Wheeler
 transform (BWT) [2] is computed and stored in a wavelet tree (WT) data
 structure [3] for fast rank queries. Only the 22 amino
-acid characters, the four characters for amino acid groups and ’/’ complete
-the alphabet  for the WT. To save memory, the WT is built according to
-a corresponding entropy-coded tree (Huffman, 1952) built of the number
-of occurrences of every character. Additionally, the UniProt accession
+acid characters, the four characters for amino acid combinations and '/' complete
+the alphabet _&Epsilon_; for the WT. To save memory, the WT is constructed according to
+a corresponding entropy-coded tree [4] built of the number
+of occurrences of every character. Additionally, the [UniProt](uniprot.org) accession
 numbers are stored for every protein. We implemented an efficient
-function querying all character occurrences within a substring in O()
-where  = jj. The SA is necessary to retrieve the starting positions of
+function querying all character occurrences within a substring in _O_(_&sigma;_)
+where _&sigma;_=|_&Epsilon;_|. The SA is necessary to retrieve the starting positions of
 the mapped peptides within a protein. To save memory, we sample the SA
 and can retrieve the missing entries by using the last-to-front (LF)-mapping
-function (Ferragina and Manzini, 2000) on the BWT. For both peptide and
-sequence tag mapping, we utilize the backward search (Ferragina and
-Manzini, 2000) which finds all occurrences of pattern P in text T inO(p)
-where p = jPj.
+function [5] on the BWT. For both peptide and
+sequence tag mapping, we utilize the backward search [5] which finds all occurrences of a pattern _P_ in a text _T_ in _O_(_p_) where _p_ = |P|.
 
 ### Peptide Mapping ###
 To manage ambiguous AAs and AAs with indistinguishable mass, we first
@@ -140,6 +138,8 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 [1] [Manber and Myers, 1990](suffix array)
 [2] [Burrows and Wheeler, 1994](BWT)
 [3] [Grossi et al., 2003](Wavelet tree)
+[4] [Huffman, 1952](Entropy coded tree)
+[5] [Ferragina and Manzini, 2000](LF-mapping)
 [1] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)
 [2] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
 
