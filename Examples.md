@@ -10,7 +10,6 @@
   * [In Silico Protein Digestion](#in-silico-protein-digestion)
   * [Proteomics Experiments Standardized Customizable Objects](#proteomics-experiments-standardized-customizable-objects)
   * [Automatic Generation of Data Access Code](#automatic-generation-of-data-access-code)
-  * [Mapping Peptides and Sequence Tags against Proteome](#mapping-peptides-and-sequence-tags-against-proteome)
 
 For the complete source code of all demos see the com.compomics.util.examples package.
 
@@ -388,42 +387,6 @@ utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
 
 The above command line will create a class called TestTableAccessor in the com.compomics.test.db package that can be used to access the data in the tabled named ´testTable´, using the provided user name and password to access the database.
 
-
-## Mapping Peptides and Sequence Tags against Proteome ##
-
-To infer proteins from a given set of peptides or a sequence tags with a given proteome, utilities provides a peptide mapping tool. A performance benchmark can be reviewed [here](PeptideMapper).
-
-```java
-java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping
-
-Usage:
-        PeptideMapping -[p|t] <InputFasta> <InputPeptide|TagList> <OutputResultList> [<UtilitiesParameterFile>]
-```
-
-Example to map peptides:
-
-```java
-java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv result-file.csv
-```
-
-Structure of a peptide list:
-
-```java
-peptidesequence1
-peptidesequence2
-peptidesequence3
-...
-```
-
-Structure of a sequence tag list:
-
-```java
-tagMass1,tagSequence2,tagMass3
-tagMass1,tagSequence2,tagMass3
-tagMass1,tagSequence2,tagMass3
-502.5960,SGLTR,1942.5030
-...
-```
 
 [Top of page](#contents)
 
