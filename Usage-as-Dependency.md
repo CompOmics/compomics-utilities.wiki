@@ -1,6 +1,6 @@
 # Usage as Depencency
 
-The compomics-utilities can be used as dependency in other applications. It can be used as maven dependency by adding the following blocs in your _pom_ file.
+The package can be used as dependency in other applications. This can be done in [Maven](https://maven.apache.org/) by adding the following blocs in your _pom_ file.
 
 ```xml
         <dependency>
