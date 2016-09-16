@@ -5,6 +5,7 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
   * [Methods](#methods)
   * [Performance](#performance)
   * [Troubleshooting](#troubleshooting)
+  * [References](#references)
 
 <br>
 
