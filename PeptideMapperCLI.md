@@ -9,7 +9,7 @@
 ```java
 java -cp utilities-X.Y.Z.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -[p|t] <InputFasta> <InputList> <OutputResultList> [<UtilitiesParameterFile>]
 ```
-Please replace _X.Y.Z_ by the version used, e.g. _4.7.2_.
+Please replace _X.Y.Z_ by the version used, _e.g._ 4.7.2.
 
 
 | Option                 | Value        | Description                                                                    |
