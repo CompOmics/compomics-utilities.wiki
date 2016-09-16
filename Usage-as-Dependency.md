@@ -1,8 +1,28 @@
-# Examples
+# Usage as Depencency
+
+The compomics-utilities can be used as dependency in other applications. It can be used as maven dependency by adding the following blocs in your _pom_ file.
+
+```xml
+        <dependency>
+            <groupId>com.compomics</groupId>
+            <artifactId>utilities</artifactId>
+            <version>4.7.2</version>
+            <exclusions>
+        </dependency>
+```
+Please replace _X.Y.Z_ by the version used, _e.g._ 4.7.2.
+
+```xml
+        <repository>
+            <id>archiva.compomics_maven_2</id>
+            <name>Internal Release Repository</name>
+            <url>http://genesis.ugent.be/archiva/repository/compomics_maven_2</url>
+        </repository>
+```
 
 ---
 
-## Contents ##
+## Usage Examples ##
 
   * [Spectrum Panel](#spectrum-panel)
   * [Chromatogram Panel](#chromatogram-panel)
