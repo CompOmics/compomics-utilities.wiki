@@ -6,11 +6,10 @@ The compomics-utilities can be used as dependency in other applications. It can 
         <dependency>
             <groupId>com.compomics</groupId>
             <artifactId>utilities</artifactId>
-            <version>4.7.2</version>
+            <version>X.Y.Z</version>
             <exclusions>
         </dependency>
 ```
-Please replace _X.Y.Z_ by the version used, _e.g._ 4.7.2.
 
 ```xml
         <repository>
@@ -19,6 +18,7 @@ Please replace _X.Y.Z_ by the version used, _e.g._ 4.7.2.
             <url>http://genesis.ugent.be/archiva/repository/compomics_maven_2</url>
         </repository>
 ```
+Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
 
 ---
 
