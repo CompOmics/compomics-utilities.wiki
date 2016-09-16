@@ -30,8 +30,9 @@ Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
   * [In Silico Protein Digestion](#in-silico-protein-digestion)
   * [Proteomics Experiments Standardized Customizable Objects](#proteomics-experiments-standardized-customizable-objects)
   * [Automatic Generation of Data Access Code](#automatic-generation-of-data-access-code)
+  * [Amino Acid Sequence Mapping](#amino-acid-sequence-mapping)
 
-For the complete source code of all demos see the [com.compomics.util.examples](https://github.com/compomics/compomics-utilities/tree/master/src/main/java/com/compomics/util/examples) package.
+For the complete source code of the demos see the [com.compomics.util.examples](https://github.com/compomics/compomics-utilities/tree/master/src/main/java/com/compomics/util/examples) package.
 
 See also the  [compomics-utilities JavaDoc](http://genesis.ugent.be/maven2/com/compomics/utilities/javadoc/).
 
