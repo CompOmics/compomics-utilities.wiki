@@ -6,7 +6,7 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
   * [Performance](#performance)
   * [Troubleshooting](#troubleshooting)
 
----
+<br>
 
 ## Methods ##
 
@@ -47,52 +47,53 @@ preceding sequences in the database creating a set of sequences _s'_. For
 every sequence in _s'_, we store a nominal mass based on the individual amino acid masses and fixed modifications provided. We compute alternative possible masses based on the variable modifications. A sequence in _s'_ is kept when reaching _m<sub>1</sub>_ making a new set of sequences _s"_, and discarded if the nominal mass exceeds _m<sub>1</sub>_ plus a given tolerance mass. Subsequently, we extend every sequence in _s"_ with its possible following amino acids as done previously until reaching _m<sub>2</sub>_. Since this extension is conducted in the opposite direction, we also compute an index for the reversed protein sequences. Having extended _s_ to all sequences matching the tag, all proteins
 it appears in as well as the corresponding starting positions are returned.
 
----
+<br>
 
 ## Performance ##
 
-For the following benchmark, we are using an Intel(R) Xeon(R) 2.80GHz quad core desktop computer with 16GB RAM. Remark that only one core is used for the performance tests, since the task of mapping independent peptides against a proteome is embarrassingly parallel where the computation time can almost be devided by the number of used cores.
+For the following benchmark, we are using an Intel(R) Xeon(R) 2.80 GHz quad core desktop computer with 16 GB RAM. Note that only one core is used for the performance tests, since the task of mapping independent peptides against a sequence database can be heavily parallelized, the computation time can almost be divided by the number of cores used.
 
-### Datasets and Properties ###
+### Protein Sequences Databases and Benchmark Datasets ###
 
 Yeast (May 2016):
-  * size: 6721 Proteins, 3025143 residues, 0 X residues containing
+  * size: 6,721 Proteins, 3,025,143 residues, 0 _X_ residues
   * fixed modifications:
   * variable modifications:
-  * fragment tolerance: 0.02Da
+  * fragment tolerance: 0.02 Da
 
 Mouse (May 2016):
-  * size: 16813 Proteins, 9474758 residues, 79 X residues containing
+  * size: 16,813 Proteins, 9,474,758 residues, 79 _X_ residues
   * fixed modifications: Cabamidomethylation of C
   * variable modifications:
-  * fragment tolerance: 0.02Da
+  * fragment tolerance: 0.02 Da
 
 Human (July 2015):
-  * size: 20207 Proteins, 11326153 residues, 670 X residues containing
+  * size: 20,207 Proteins, 11,326,153 residues, 670 _X_ residues
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications:
-  * fragment tolerance: 0.02Da
+  * fragment tolerance: 0.02 Da
 
-Proteogenomics (March 2015) [2]:
-  * size: 83721 Proteins, 13851427 residues, 0 X residues containing
+Proteogenomics (March 2015) [6]:
+  * size: 83,721 Proteins, 13,851,427 residues, 0 _X_ residues
   * fixed modifications: Cabamidomethylation of C, Oxydation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
-  * fragment tolerance: 0.5Da
+  * fragment tolerance: 0.5 Da
 
-Metaproteomics (January 2013) [1]:
-  * size 55152 Proteins, 100955085 residues, 2561698 X residues containing
+Metaproteomics (January 2013) [7]:
+  * size 55,152 Proteins, 100,955,085 residues, 2,561,698 _X_ residues
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
-  * fragment tolerance: 0.2Da
+  * fragment tolerance: 0.2 Da
 
-All UniProt proteomes (July 2016):
-  * size: 551705 Proteins, 197114987 residues, 8027 X residues containing
+All UniProt proteomes concatenated (July 2016):
+  * size: 551,705 Proteins, 197,114,987 residues, 8,027 _X_ residues
   * fixed modifications: Cabamidomethylation of C, Oxydation of M
   * variable modifications: Acetylation of K
-  * fragment tolerance: 0.02Da
+  * fragment tolerance: 0.02 Da
 
+For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of different sizes (|D1| = 1,000, |D2| = 10,000, |D3| = 100,000, |D4| = 1,000,000) were created by extracting peptides and tags at random positions in the database. 
 
-### Results - index creation ###
+### Results - Index Creation ###
 | Data sets peptides      | time [s] | size [MB] |
 | ------------- |:------:| :-----:|
 | Yeast | 2.55 | 7.02 |
@@ -102,10 +103,9 @@ All UniProt proteomes (July 2016):
 | Metagenomics | 58.35 | 238.7 |
 | All Proteomes | 122.08 | 458.1 |
 
-### Results - mapping ###
-We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1| = 1000, |D2| = 10000, |D3| = 100000, |D4| = 1000000) into account and measured the computation time in seconds.
+### Results - Mapping Time ###
 
-| Data sets peptides      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
+| Peptides      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.041 | 0.206 | 1.385 | 12.018 | 7.028 |
 | Mouse | 0.057 |0.313 | 2.291 |19.49 |
@@ -114,7 +114,7 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Metaproteomics | 0.224 | 1.547 | 13.49 | 134.5 |
 | All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
-| Data sets tags      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
+| Tags      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
 | ------------- |:------:| :-----:| :-----:| :-----:|
 | Yeast | 0.096 | 0.59 | 3.863 | 33.596 |
 | Mouse | 0.167 | 1.196 | 9.910 | 97.106 |
@@ -123,17 +123,22 @@ We took pepitde and sequence tag sets D = {D1, D2, D3, D4} of several sizes (|D1
 | Metaproteomics | 3.978 | 36.48 | 324.4 | 3154 |
 | All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
 
----
+<br>
 
 ## Troubleshooting ##
 
 Should you encounter any issue with the usage of PeptideMapper, please create a new entry in the [issue tracker] (https://github.com/compomics/compomics-utilities/issues).
 
+<br>
 
-[1] [Manber and Myers, 1990](suffix array)
-[2] [Burrows and Wheeler, 1994](BWT)
-[3] [Grossi et al., 2003](Wavelet tree)
-[4] [Huffman, 1952](Entropy coded tree)
-[5] [Ferragina and Manzini, 2000](LF-mapping)
+## References ##
+
+[1] [Manber and Myers, _1st Annual ACM-SIAM Symposium on Discrete Algorithms_, 1990](http://epubs.siam.org/doi/abs/10.1137/0222058)
+[2] [Burrows and Wheeler, _Technical report, Digital Equipment
+Corporation_, 1994](http://www.hpl.hp.com/techreports/Compaq-DEC/SRC-RR-124.pdf)
+[3] [Grossi et al., _Proceedings of the Fourteenth Annual_
+_ACM-SIAM Symposium on Discrete Algorithms_, 2003](http://dl.acm.org/citation.cfm?id=644108.644250)
+[4] [Huffman, _Proceedings of the Institute of Radio Engineers_, 1952](https://www.ic.tu-berlin.de/fileadmin/fg121/Source-Coding_WS12/selected-readings/10_04051119.pdf)
+[5] [Ferragina and Manzini, _Proceedings of the 41st Annual Symposium on Foundations of Computer Science_, 2000](https://people.unipmn.it/manzini/papers/focs00draft.pdf)
 [6] [Tanca et al: PLoS ONE. 2013.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)
 [7] [Crappé et al: Nucleic Acids Research. 2014.](http://nar.oxfordjournals.org/content/43/5/e29.long)
