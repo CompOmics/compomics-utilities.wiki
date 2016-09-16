@@ -390,10 +390,7 @@ Proteomics data is often stored in relational databases and to use the data the 
 Usage:
 
 ```java
-java -cp utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
-
-Usage:
-        DBAccessGenerator [--user <username> --password <password>] <DBDriver> <DBURL> <tablename> <outputpackage>
+java -cp utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator [--user <username> --password <password>] <DBDriver> <DBURL> <tablename> <outputpackage>
 ```
 
 Example:
@@ -407,6 +404,43 @@ utilities-X.Y.Z.jar com.compomics.util.db.DBAccessorGenerator
 
 The above command line will create a class called TestTableAccessor in the com.compomics.test.db package that can be used to access the data in the tabled named ´testTable´, using the provided user name and password to access the database.
 
+
+[Top of page](#contents)
+
+---
+
+## Amino Acid Sequence Mapping ##
+
+It is often necessary to map amino acid sequences to a protein database. This can be achieved using our [[PeptideMapper]] application. The code below shows how to use this application as dependency. An example of code can be found in the PeptideMapper command line interface [class](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/protein_inference/executable/PeptideMapping.java).
+
+```java
+
+    // Parse the fasta file
+    SequenceFactory sequenceFactory = SequenceFactory.getInstance();
+    sequenceFactory.loadFastaFile(fastaFile);
+
+    // Index the protein sequences
+    FMIndex peptideMapper = new FMIndex(waitingHandler, true, ptmSettings, peptideVariantsPreferences)
+
+    // Map a peptide sequence to the protein sequences
+    ArrayList<PeptideProteinMapping> proteinMapping = peptideMapper.getProteinMapping(sequence, sequenceMatchingPreferences);
+
+    // Map a sequence tag to the protein sequences
+    ArrayList<PeptideProteinMapping> proteinMapping = peptideMapper.getProteinMapping(tag, null, sequenceMatchingPreferences, tolerance);
+
+```
+
+The above code requires the following objects.
+| Object                 | Class        | Description                                                                    |
+| ---------------------- |:------------:| ------------------------------------------------------------------------------ |
+| fastaFile | [File](https://docs.oracle.com/javase/7/docs/api/java/io/File.html) | File containing the protein sequences in the fasta format. |
+| waitingHandler | [WaitingHandler](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/waiting/WaitingHandler.java) | A waiting handler, see some implementations [here](https://github.com/compomics/compomics-utilities/tree/master/src/main/java/com/compomics/util/gui/waiting/waitinghandlers). Ignored if null.|
+| ptmSettings | [PtmSettings](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/identification_parameters/PtmSettings.java) | The PTM settings to use. |
+| peptideVariantsPreferences | [PeptideVariantsPreferences](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/preferences/PeptideVariantsPreferences.java) | Peptide variants to consider. For no variants use PeptideVariantsPreferences.getNoVariantPreferences(). |
+| sequence | [String](https://docs.oracle.com/javase/7/docs/api/java/lang/String.html) | A peptide sequence as String. |
+| sequenceMatchingPreferences| [SequenceMatchingPreferences](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/preferences/SequenceMatchingPreferences.java) | The sequence matching preferences. For identical string matching use _SequenceMatchingPreferences.getStringMatching()_, for amino acid matching use _SequenceMatchingPreferences.getDefaultSequenceMatching()_. |
+| tag| [Tag](https://github.com/compomics/compomics-utilities/blob/master/src/main/java/com/compomics/util/experiment/identification/amino_acid_tags/Tag.java) | An amino acid sequence tag. |
+| tolerance | double | The mass tolerance to use for the mass gaps mapping. |
 
 [Top of page](#contents)
 
