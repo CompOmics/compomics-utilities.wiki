@@ -1,4 +1,4 @@
-# Usage as Depencency
+# Usage As Depencency
 
 The utilities package can be used as dependency in other applications. This can be done in [Maven](https://maven.apache.org) by adding the following blocs in your _pom_ file.
 
