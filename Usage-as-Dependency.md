@@ -9,15 +9,14 @@ The utilities package can be used as dependency in other applications. This can 
             <version>X.Y.Z</version>
             <exclusions>
         </dependency>
-```
 
-```xml
         <repository>
             <id>archiva.compomics_maven_2</id>
             <name>Internal Release Repository</name>
             <url>http://genesis.ugent.be/archiva/repository/compomics_maven_2</url>
         </repository>
 ```
+
 Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
 
 ---
