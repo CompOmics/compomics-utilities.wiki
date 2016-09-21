@@ -15,5 +15,5 @@ This command line application allows you to use our [[PeptideMapper]] on lists o
 * [ProteinInference](https://github.com/compomics/compomics-utilities/wiki/ProteinInference)
 This page provides background and help on protein inference problems.
 
-* [Usage As Dependency](https://github.com/compomics/compomics-utilities/wiki/Usage-As-Dependency)
+* [Usage As Dependency](https://github.com/compomics/compomics-utilities/wiki/UsageAsDependency)
 Most of our back-end code is stored in the compomics-utilities package and can be used as dependency in other application. The code is written in java under the permissive [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0).
