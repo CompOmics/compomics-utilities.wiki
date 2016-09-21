@@ -6,7 +6,7 @@ We have implemented queries for peptide sequences as well as sequence tags (alte
 
 PeptideMapper can be used standalone in command line or integrated as a dependency in other applications.
 
-For command line options and format specifications, please refer to [PeptideShakerCLI](https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI). For use as a dependency, please refer to [[Usage as Dependency]].
+For command line options and format specifications, please refer to [PeptideShakerCLI](https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI). For use as a dependency, please refer to [Usage as Dependency](https://github.com/compomics/compomics-utilities/wiki/Usage-as-Dependency).
 
   * [Methods](#methods)
   * [Performance](#performance)
