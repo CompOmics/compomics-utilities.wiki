@@ -3,6 +3,7 @@
 The utilities package can be used as dependency in other applications. This can be done in [Maven](https://maven.apache.org) by adding the following blocs in your _pom_ file. Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
 
 ```xml
+<!-- The compomics utilities dependency -->
 <dependency>
         <groupId>com.compomics</groupId>
         <artifactId>utilities</artifactId>
