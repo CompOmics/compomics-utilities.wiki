@@ -1,6 +1,6 @@
 # Usage As Depencency
 
-The utilities package can be used as dependency in other applications. This can be done in [Maven](https://maven.apache.org) by adding the following blocs in your _pom_ file.
+The utilities package can be used as dependency in other applications. This can be done in [Maven](https://maven.apache.org) by adding the following blocs in your _pom_ file. Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
 
 ```xml
 <dependency>
@@ -10,6 +10,7 @@ The utilities package can be used as dependency in other applications. This can 
         <exclusions>
 </dependency>
 
+<!-- UGent Genesis repository -->
 <repository>
         <id>genesis-maven2-repository</id>
         <name>Genesis maven2 repository</name>
@@ -38,8 +39,6 @@ The utilities package can be used as dependency in other applications. This can 
         <url>http://www.ebi.ac.uk/Tools/maven/repos/content/repositories/pst-snapshots</url>
 </repository>
 ```
-
-Please replace _X.Y.Z_ by the version of interest, _e.g._ 4.7.2.
 
 ---
 
