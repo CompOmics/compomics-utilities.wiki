@@ -92,6 +92,8 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
                           If more than one enzyme was used, please provide the missed cleavages for 
                           every enzyme in the same order as comma separated list with quotes, e.g. "0, 1"
 
+-mc                       Number of allowed missed cleavages, default is '2'.
+
 -fixed_mods               Fixed modifications as comma separated list,
                           e.g., "Oxidation of M, Phosphorylation of S"
                           Note: case sensitive.
@@ -103,8 +105,6 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -min_charge               Minimal charge to search for, default is '2'.
 
 -max_charge               Maximal charge to search for, default is '4'.
-
--mc                       Number of allowed missed cleavages, default is '2'.
 
 -fi                       Type of forward ion searched, default is 'b'.
 
