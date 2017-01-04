@@ -151,11 +151,11 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>22.02</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Human</td>
+    <td>252.0</td>
+    <td>7.49</td>
+    <td>537.9</td>
+    <td>26.33</td>
   </tr>
   <tr>
     <td></td>
