@@ -1,6 +1,6 @@
 # PeptideMapper - Efficient Amino Acid Sequence Mapping #
 
-PeptideMapper is an lightweight and efficient application for the mapping of amino acid sequences onto protein databases in the [FASTA format](https://en.wikipedia.org/wiki/FASTA_format). It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried.
+PeptideMapper is a lightweight and efficient application for the mapping of amino acid sequences onto protein databases in the [FASTA format](https://en.wikipedia.org/wiki/FASTA_format). It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried.
 
 We have implemented queries for peptide sequences as well as sequence tags (alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms).
 
@@ -116,12 +116,12 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 
 | Database      | time [s] | size [MB] |
 | ------------- |:------:| :-----:|
-| Yeast | 2.55 | 7.02 |
-| Mouse | 6.575 | 22.02 |
-| Human | 7.49 | 26.33 |
-| Proteogenomics | 8.81 | 32.38 |
-| Metagenomics | 58.35 | 238.7 |
-| All Proteomes | 122.08 | 458.1 |
+| Yeast | 2.55 | | 7.02 |
+| Mouse | 6.575 | | 22.02 |
+| Human | 7.49 | | 26.33 |
+| Proteogenomics | 8.81 | | 32.38 |
+| Metagenomics | 58.35 | | 238.7 |
+| All Proteomes | 122.08 | | 458.1 |
 
 ### Results - Peptide Sequences Mapping Time ###
 
