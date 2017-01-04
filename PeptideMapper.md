@@ -123,6 +123,21 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 | Metagenomics | 58.35 | | 238.7 |
 | All Proteomes | 122.08 | | 458.1 |
 
+<table>
+  <tr>
+    <td>Database</td>
+    <td colspan="2">time [s]</td>
+    <td colspan="2">size [MB]</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+  </tr>
+</table>
+
 ### Results - Peptide Sequences Mapping Time ###
 
 | Database      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
