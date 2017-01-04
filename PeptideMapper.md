@@ -145,9 +145,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Mouse</td>
-    <td></td>
+    <td>212.9</td>
     <td>6.57</td>
-    <td></td>
+    <td>601.5</td>
     <td>22.02</td>
   </tr>
   <tr>
