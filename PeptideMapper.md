@@ -166,9 +166,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Metagenomics</td>
-    <td></td>
+    <td>2956</td>
     <td>58.35</td>
-    <td></td>
+    <td>5423</td>
     <td>238.7</td>
   </tr>
   <tr>
