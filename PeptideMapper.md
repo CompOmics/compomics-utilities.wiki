@@ -126,8 +126,8 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 <table>
   <tr>
     <td>Database</td>
-    <td colspan="2">time [s]</td>
-    <td colspan="2">size [MB]</td>
+    <td colspan="2" align="center">time [s]</td>
+    <td colspan="2" align="center">size [MB]</td>
   </tr>
   <tr>
     <td></td>
@@ -136,6 +136,14 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>ProteinTree</td>
     <td>FM-Index</td>
   </tr>
+  <tr>
+    <td>Yeast</td>
+    <td>2.55</td>
+    <td>65.73</td>
+    <td>7.02</td>
+    <td>204.3</td>
+  </tr>
+
 </table>
 
 ### Results - Peptide Sequences Mapping Time ###
