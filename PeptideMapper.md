@@ -64,7 +64,7 @@ it appears in as well as the corresponding starting positions are returned.
 
 ## Performance ##
 
-For the following benchmark tests, we are using an Intel(R) Xeon(R) 2.80 GHz quad core desktop computer with 16 GB RAM. Note that only one core is used for the performance tests, since the task of mapping independent peptides against a sequence database can be heavily parallelized, the computation time can almost be divided by the number of cores used.
+For the following benchmark tests, we are using an Intel(R) Xeon(R) 2.80 GHz quad core desktop computer with 16 GB RAM. Note that only one core is used for the performance tests, since the task of mapping independent peptides against a sequence database can be heavily parallelized, the computation time can almost be divided by the number of cores used. We compared both index methods the prior ProteinTree with the new adapted FM-Index.
 
 ### Protein Sequences Databases and Benchmark Datasets ###
 
@@ -138,10 +138,45 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Yeast</td>
-    <td>2.55</td>
     <td>65.73</td>
-    <td>7.02</td>
+    <td>2.55</td>
     <td>204.3</td>
+    <td>7.02</td>
+  </tr>
+  <tr>
+    <td>Mouse</td>
+    <td></td>
+    <td>6.57</td>
+    <td></td>
+    <td>22.02</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 
 </table>
