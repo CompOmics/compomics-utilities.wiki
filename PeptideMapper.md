@@ -114,15 +114,6 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 
 ### Results - Index Creation ###
 
-| Database      | time [s] | size [MB] |
-| ------------- |:------:| :-----:|
-| Yeast | 2.55 | | 7.02 |
-| Mouse | 6.575 | | 22.02 |
-| Human | 7.49 | | 26.33 |
-| Proteogenomics | 8.81 | | 32.38 |
-| Metagenomics | 58.35 | | 238.7 |
-| All Proteomes | 122.08 | | 458.1 |
-
 <table>
   <tr>
     <th>Database</th>
