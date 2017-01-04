@@ -159,9 +159,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Proteogenomics</td>
-    <td></td>
+    <td>526.2</td>
     <td>8.81</td>
-    <td></td>
+    <td>1211</td>
     <td>32.38</td>
   </tr>
   <tr>
