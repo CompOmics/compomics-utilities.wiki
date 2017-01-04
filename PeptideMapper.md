@@ -158,25 +158,25 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>26.33</td>
   </tr>
   <tr>
+    <td>Proteogenomics</td>
     <td></td>
+    <td>8.81</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>32.38</td>
   </tr>
   <tr>
+    <td>Metagenomics</td>
     <td></td>
+    <td>58.35</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>238.7</td>
   </tr>
   <tr>
+    <td>All Proteomes</td>
     <td></td>
+    <td>122.08</td>
     <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>458.1</td>
   </tr>
 
 </table>
