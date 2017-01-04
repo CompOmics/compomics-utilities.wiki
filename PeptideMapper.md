@@ -26,14 +26,14 @@ transform (BWT) [\[2\]](#references) is computed and stored in a wavelet tree (W
 structure [\[3\]](#references) for fast rank queries.
 
 Only the 22 amino acid characters, the four characters for amino acid combinations and '/' complete
-the alphabet _&Epsilon; for the WT. To save memory, the WT is constructed according to
+the alphabet &Epsilon; for the WT. To save memory, the WT is constructed according to
 a corresponding entropy-coded tree [\[4\]](#references) built from the number
 of occurrences of every character. Additionally, the accession
 numbers extracted from the header are stored for every protein.
 
 We implemented an efficient
 function querying all character occurrences within a substring in _O_(&sigma;)
-where &sigma;_=|_&Epsilon;_|. The SA is necessary to retrieve the starting positions of
+where &sigma;_=|&Epsilon;|. The SA is necessary to retrieve the starting positions of
 the mapped peptides within a protein. To save memory, we sample the SA
 and can retrieve the missing entries by using the last-to-front (LF)-mapping
 function [\[5\]](#references) on the BWT.
