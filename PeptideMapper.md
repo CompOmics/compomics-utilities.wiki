@@ -125,9 +125,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 
 <table>
   <tr>
-    <td>Database</td>
-    <td colspan="2" align="center">time [s]</td>
-    <td colspan="2" align="center">size [MB]</td>
+    <th>Database</th>
+    <th colspan="2">time [s]</th>
+    <th colspan="2">size [MB]</th>
   </tr>
   <tr>
     <td></td>
