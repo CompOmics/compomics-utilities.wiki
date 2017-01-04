@@ -1,6 +1,6 @@
 # PeptideMapper - Efficient Amino Acid Sequence Mapping #
 
-PeptideMapper is a lightweight and efficient application for the mapping of amino acid sequences onto protein databases in the [FASTA format](https://en.wikipedia.org/wiki/FASTA_format). It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried.
+PeptideMapper is an lightweight and efficient application for the mapping of amino acid sequences onto protein databases in the [FASTA format](https://en.wikipedia.org/wiki/FASTA_format). It takes advantage of the latest advances in string pattern matching to create a self-contained index that can be rapidly queried.
 
 We have implemented queries for peptide sequences as well as sequence tags (alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms).
 
