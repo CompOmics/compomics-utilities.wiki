@@ -164,9 +164,9 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>All Proteomes</td>
-    <td>8653</td>
-    <td>122.08</td>
     <td></td>
+    <td>122.08</td>
+    <td>8653</td>
     <td>458.1</td>
   </tr>
 
