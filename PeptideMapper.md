@@ -206,13 +206,13 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Mouse</td>
-    <td></td>
+    <td>10.17</td>
     <td>0.057</td>
-    <td></td>
+    <td>22.48</td>
     <td>0.313</td>
-    <td></td>
+    <td>35.93</td>
     <td>2.291</td>
-    <td></td>
+    <td>90.23</td>
     <td>19.49</td>
   </tr>
   <tr>
@@ -297,14 +297,14 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Mouse</td>
-    <td></td>
+    <td>7.14</td>
     <td>0.167</td>
-    <td></td>
+    <td>29.48</td>
     <td>1.196</td>
-    <td></td>
+    <td>107.3</td>
     <td>9.910</td>
-    <td></td>
-    <td>97.106</td>
+    <td>871.5</td>
+    <td>97.10</td>
   </tr>
   <tr>
     <td>Human</td>
