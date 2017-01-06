@@ -183,6 +183,95 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 | Metaproteomics | 0.224 | 1.547 | 13.49 | 134.5 |
 | All Proteomes | 0.119 | 0.643 | 6.270 | 62.20 |
 
+<table>
+  <tr>
+    <th>Database</th>
+    <th colspan="2">D1 [s]</th>
+    <th colspan="2">D2 [s]</th>
+    <th colspan="2">D3 [s]</th>
+    <th colspan="2">D4 [s]</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+  </tr>
+  <tr>
+    <td>Yeast</td>
+    <td></td>
+    <td>0.041</td>
+    <td></td>
+    <td>0.206</td>
+    <td></td>
+    <td>1.385</td>
+    <td></td>
+    <td>12.018</td>
+  </tr>
+  <tr>
+    <td>Mouse</td>
+    <td></td>
+    <td>0.057</td>
+    <td></td>
+    <td>0.313</td>
+    <td></td>
+    <td>2.291</td>
+    <td></td>
+    <td>19.49</td>
+  </tr>
+  <tr>
+    <td>Human</td>
+    <td></td>
+    <td>0.056</td>
+    <td></td>
+    <td>0.403</td>
+    <td></td>
+    <td>2.297</td>
+    <td></td>
+    <td>21.35</td>
+  </tr>
+  <tr>
+    <td>Proteogenomics</td>
+    <td></td>
+    <td>0.058</td>
+    <td></td>
+    <td>0.262</td>
+    <td></td>
+    <td>2.094</td>
+    <td></td>
+    <td>17.71</td>
+  </tr>
+  <tr>
+    <td>Metagenomics</td>
+    <td></td>
+    <td>0.224</td>
+    <td></td>
+    <td>1.547</td>
+    <td></td>
+    <td>13.49</td>
+    <td></td>
+    <td>134.5</td>
+  </tr>
+  <tr>
+    <td>All Proteomes</td>
+    <td></td>
+    <td>0.119</td>
+    <td></td>
+    <td>0.643</td>
+    <td></td>
+    <td>6.270</td>
+    <td></td>
+    <td>62.20</td>
+  </tr>
+</table>
+
+
+
 ### Results - Sequence Tags Mapping Time ###
 
 | Database      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
