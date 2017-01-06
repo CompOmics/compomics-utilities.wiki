@@ -274,14 +274,92 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 
 ### Results - Sequence Tags Mapping Time ###
 
-| Database      | D1 [s] | D2 [s] | D3 [s] | D4 [s] |
-| ------------- |:------:| :-----:| :-----:| :-----:|
-| Yeast | 0.096 | 0.59 | 3.863 | 33.596 |
-| Mouse | 0.167 | 1.196 | 9.910 | 97.106 |
-| Human | 0.178 | 1.352 | 11.67 | 114.4 |
-| Proteogenomics | 0.297 | 1.546 | 12.16 | 119.1 |
-| Metaproteomics | 3.978 | 36.48 | 324.4 | 3154 |
-| All Proteomes | 1.417 | 12.85 | 112.8 | 1145.0 |
+<table>
+  <tr>
+    <th>Database</th>
+    <th colspan="2">D1 [s]</th>
+    <th colspan="2">D2 [s]</th>
+    <th colspan="2">D3 [s]</th>
+    <th colspan="2">D4 [s]</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+    <td>ProteinTree</td>
+    <td>FM-Index</td>
+  </tr>
+  <tr>
+    <td>Yeast</td>
+    <td>4.67</td>
+    <td>0.096</td>
+    <td>20.64</td>
+    <td>0.59</td>
+    <td>38.12</td>
+    <td>3.863</td>
+    <td>205.9</td>
+    <td>33.596</td>
+  </tr>
+  <tr>
+    <td>Mouse</td>
+    <td></td>
+    <td>0.167</td>
+    <td></td>
+    <td>1.196</td>
+    <td></td>
+    <td>9.910</td>
+    <td></td>
+    <td>97.106</td>
+  </tr>
+  <tr>
+    <td>Human</td>
+    <td></td>
+    <td>0.178</td>
+    <td></td>
+    <td>1.352</td>
+    <td></td>
+    <td>11.67</td>
+    <td></td>
+    <td>114.4</td>
+  </tr>
+  <tr>
+    <td>Proteogenomics</td>
+    <td></td>
+    <td>0.297</td>
+    <td></td>
+    <td>1.546</td>
+    <td></td>
+    <td>12.16</td>
+    <td></td>
+    <td>119.1</td>
+  </tr>
+  <tr>
+    <td>Metagenomics</td>
+    <td></td>
+    <td>3.978</td>
+    <td></td>
+    <td>36.48</td>
+    <td></td>
+    <td>324.4</td>
+    <td></td>
+    <td>3154</td>
+  </tr>
+  <tr>
+    <td>All Proteomes</td>
+    <td></td>
+    <td>1.417</td>
+    <td></td>
+    <td>12.85</td>
+    <td></td>
+    <td>112.8</td>
+    <td></td>
+    <td>1145.0</td>
+  </tr>
+</table>
 
 ## Troubleshooting ##
 
