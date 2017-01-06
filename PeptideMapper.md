@@ -195,13 +195,13 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Yeast</td>
-    <td></td>
+    <td>6.067</td>
     <td>0.041</td>
-    <td></td>
+    <td>16.96</td>
     <td>0.206</td>
-    <td></td>
+    <td>22.45</td>
     <td>1.385</td>
-    <td></td>
+    <td>72.01</td>
     <td>12.018</td>
   </tr>
   <tr>
