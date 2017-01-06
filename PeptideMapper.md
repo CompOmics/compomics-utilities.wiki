@@ -217,24 +217,24 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Human</td>
-    <td></td>
+    <td>8.26</td>
     <td>0.056</td>
-    <td></td>
+    <td>25.85</td>
     <td>0.403</td>
-    <td></td>
+    <td>123.1</td>
     <td>2.297</td>
-    <td></td>
+    <td>o.u.m.</td>
     <td>21.35</td>
   </tr>
   <tr>
     <td>Proteogenomics</td>
-    <td></td>
+    <td>8.91</td>
     <td>0.058</td>
-    <td></td>
+    <td>39.26</td>
     <td>0.262</td>
-    <td></td>
+    <td>259.2</td>
     <td>2.094</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>17.71</td>
   </tr>
   <tr>
@@ -308,24 +308,24 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Human</td>
-    <td></td>
+    <td>8.03</td>
     <td>0.178</td>
-    <td></td>
+    <td>31.76</td>
     <td>1.352</td>
-    <td></td>
+    <td>146.0</td>
     <td>11.67</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>114.4</td>
   </tr>
   <tr>
     <td>Proteogenomics</td>
-    <td></td>
+    <td>9.85</td>
     <td>0.297</td>
-    <td></td>
+    <td>40.11</td>
     <td>1.546</td>
-    <td></td>
+    <td>234.7</td>
     <td>12.16</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>119.1</td>
   </tr>
   <tr>
