@@ -239,24 +239,24 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Metagenomics</td>
-    <td></td>
+    <td>70.72</td>
     <td>0.224</td>
-    <td></td>
+    <td>1183.8</td>
     <td>1.547</td>
-    <td></td>
+    <td>9015</td>
     <td>13.49</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>134.5</td>
   </tr>
   <tr>
     <td>All Proteomes</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>0.119</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>0.643</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>6.270</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>62.20</td>
   </tr>
 </table>
@@ -330,24 +330,24 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Metagenomics</td>
-    <td></td>
+    <td>63.93</td>
     <td>3.978</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>36.48</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>324.4</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>3154</td>
   </tr>
   <tr>
     <td>All Proteomes</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>1.417</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>12.85</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>112.8</td>
-    <td></td>
+    <td>u.o.m.</td>
     <td>1145.0</td>
   </tr>
 </table>
