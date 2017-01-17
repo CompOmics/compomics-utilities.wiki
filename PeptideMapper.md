@@ -156,7 +156,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>32.38</td>
   </tr>
   <tr>
-    <td>Metagenomics</td>
+    <td>Metaproteomics</td>
     <td>2956</td>
     <td>58.35</td>
     <td>5423</td>
@@ -238,7 +238,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>17.71</td>
   </tr>
   <tr>
-    <td>Metagenomics</td>
+    <td>Metaproteomics</td>
     <td>70.72</td>
     <td>0.224</td>
     <td>1183.8</td>
@@ -329,7 +329,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>119.1</td>
   </tr>
   <tr>
-    <td>Metagenomics</td>
+    <td>Metaproteomics</td>
     <td>63.93</td>
     <td>3.978</td>
     <td>u.o.m.</td>
