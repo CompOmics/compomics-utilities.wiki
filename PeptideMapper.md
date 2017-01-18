@@ -268,86 +268,114 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 <table>
   <tr>
     <th>Database</th>
-    <th colspan="2">D1 [s]</th>
-    <th colspan="2">D2 [s]</th>
-    <th colspan="2">D3 [s]</th>
-    <th colspan="2">D4 [s]</th>
+    <th colspan="3">D1 [s]</th>
+    <th colspan="3">D2 [s]</th>
+    <th colspan="3">D3 [s]</th>
+    <th colspan="3">D4 [s]</th>
   </tr>
   <tr>
     <td></td>
     <td>ProteinTree</td>
+    <td>TagRecon</td>
     <td>FM-Index</td>
     <td>ProteinTree</td>
+    <td>TagRecon</td>
     <td>FM-Index</td>
     <td>ProteinTree</td>
+    <td>TagRecon</td>
     <td>FM-Index</td>
     <td>ProteinTree</td>
+    <td>TagRecon</td>
     <td>FM-Index</td>
   </tr>
   <tr>
     <td>Yeast</td>
     <td>4.67</td>
+    <td></td>
     <td>0.096</td>
     <td>20.64</td>
+    <td></td>
     <td>0.59</td>
     <td>38.12</td>
+    <td></td>
     <td>3.863</td>
     <td>205.9</td>
+    <td></td>
     <td>33.596</td>
   </tr>
   <tr>
     <td>Mouse</td>
     <td>7.14</td>
+    <td></td>
     <td>0.167</td>
     <td>29.48</td>
+    <td></td>
     <td>1.196</td>
     <td>107.3</td>
+    <td></td>
     <td>9.910</td>
     <td>871.5</td>
+    <td></td>
     <td>97.10</td>
   </tr>
   <tr>
     <td>Human</td>
     <td>8.03</td>
+    <td></td>
     <td>0.178</td>
     <td>31.76</td>
+    <td></td>
     <td>1.352</td>
     <td>146.0</td>
+    <td></td>
     <td>11.67</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>114.4</td>
   </tr>
   <tr>
     <td>Proteogenomics</td>
     <td>9.85</td>
+    <td></td>
     <td>0.297</td>
     <td>40.11</td>
+    <td></td>
     <td>1.546</td>
     <td>234.7</td>
+    <td></td>
     <td>12.16</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>119.1</td>
   </tr>
   <tr>
     <td>Metaproteomics</td>
     <td>63.93</td>
+    <td></td>
     <td>3.978</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>36.48</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>324.4</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>3154</td>
   </tr>
   <tr>
     <td>All Proteomes</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>1.417</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>12.85</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>112.8</td>
     <td>u.o.m.</td>
+    <td></td>
     <td>1145.0</td>
   </tr>
 </table>
