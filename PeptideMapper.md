@@ -110,7 +110,7 @@ All UniProt proteomes concatenated (July 2016):
  * variable modifications: Acetylation of K
  * fragment tolerance: 0.02 Da
 
-For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of different sizes (|D1| = 1,000, |D2| = 10,000, |D3| = 100,000, |D4| = 1,000,000) were created by extracting peptides and tags at random positions in the database. All benchmark data (proteomes, data sets, parameter files) are available [https://github.com/compomics/PeptideMapper-Benchmark](here).
+For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of different sizes (|D1| = 1,000, |D2| = 10,000, |D3| = 100,000, |D4| = 1,000,000) were created by extracting peptides and tags at random positions in the database. All benchmark data (proteomes, data sets, parameter files) are available [here](https://github.com/compomics/PeptideMapper-Benchmark).
 
 ### Results - Index Creation ###
 
