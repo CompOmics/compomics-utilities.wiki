@@ -96,7 +96,7 @@ Proteogenomics (March 2015) [\[6\]](#references):
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5 Da
 
-Metaproteomics (January 2013) [\[7\]](#references):
+Metaproteomics (January 2013) [\[7\]](#references), [\[8\]](#references):
 
   * size 55,152 Proteins, 100,955,085 residues, 2,561,698 _X_ residues
   * fixed modifications: Carbamidomethylation of C
@@ -366,4 +366,5 @@ _ACM-SIAM Symposium on Discrete Algorithms_, 2003](http://dl.acm.org/citation.cf
 [4] [Huffman, _Proceedings of the Institute of Radio Engineers_, 1952](https://www.ic.tu-berlin.de/fileadmin/fg121/Source-Coding_WS12/selected-readings/10_04051119.pdf)<br>
 [5] [Ferragina and Manzini, _Proceedings of the 41st Annual Symposium on Foundations of Computer Science_, 2000](https://people.unipmn.it/manzini/papers/focs00draft.pdf)<br>
 [6] [Tanca et al, _PLoS ONE_, 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
-[7] [Crappé et al, _Nucleic Acids Research_, 2014](http://nar.oxfordjournals.org/content/43/5/e29.long)<br>
+[7] Menschaert et al, _Molecular & Cellular Proteomics_, 2013](http://www.mcponline.org/citmgr?gca=mcprot%3B12%2F7%2F1780)<br>
+[8] [Crappé et al, _Nucleic Acids Research_, 2014](http://nar.oxfordjournals.org/content/43/5/e29.long)<br>
