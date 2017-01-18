@@ -297,7 +297,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>279</td>
     <td>0.59</td>
     <td>38.12</td>
-    <td></td>
+    <td>281</td>
     <td>3.863</td>
     <td>205.9</td>
     <td></td>
@@ -336,31 +336,31 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   <tr>
     <td>Proteogenomics</td>
     <td>9.85</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>0.297</td>
     <td>40.11</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>1.546</td>
     <td>234.7</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>12.16</td>
     <td>u.o.m.</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>119.1</td>
   </tr>
   <tr>
     <td>Metaproteomics</td>
     <td>63.93</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>3.978</td>
     <td>u.o.m.</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>36.48</td>
     <td>u.o.m.</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>324.4</td>
     <td>u.o.m.</td>
-    <td></td>
+    <td>PTMs not supported</td>
     <td>3154</td>
   </tr>
   <tr>
