@@ -355,7 +355,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>6.281</td>
     <td>u.o.m.</td>
     <td>PTMs not supported</td>
-    <td>36.48</td>
+    <td>61.37</td>
     <td>u.o.m.</td>
     <td>PTMs not supported</td>
     <td>324.4</td>
