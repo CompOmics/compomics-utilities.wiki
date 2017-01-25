@@ -324,13 +324,13 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>1063</td>
     <td>0.178</td>
     <td>31.76</td>
-    <td></td>
+    <td>1151</td>
     <td>1.352</td>
     <td>146.0</td>
-    <td></td>
+    <td>1328</td>
     <td>11.67</td>
     <td>o.o.m.</td>
-    <td></td>
+    <td>1608</td>
     <td>114.4</td>
   </tr>
   <tr>
