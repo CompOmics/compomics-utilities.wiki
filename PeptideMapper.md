@@ -389,7 +389,7 @@ unzip utilities-4.9.0.jar
 cd utilities-4.9.0
 java -cp utilities-4.9.0.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv results.csv
 ```
-A detailed description of the comand line instructions is available here.
+A detailed description of the comand line instructions is available [here](https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
 
 ## Troubleshooting ##
 
