@@ -373,7 +373,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 </table>
 o.o.m. = out of memory
 
-## Quick start ##
+## Quick Start ##
 To run PeptideMapper, download the packed zip archive of the latest [compomics-utilities](http://genesis.ugent.be/maven2/com/compomics/utilities/) library, version 4.9.0 or newer.
 
 ```java
