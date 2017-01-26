@@ -11,6 +11,7 @@ For command line options and format specifications, please refer to [PeptideMapp
   * [Methods](#methods)
   * [Performance](#performance)
   * [Troubleshooting](#troubleshooting)
+  * [Quick Start](#quickstart)
   * [References](#references)
 
 ## Methods ##
