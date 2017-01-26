@@ -151,17 +151,17 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
   </tr>
   <tr>
     <td>Metaproteomics</td>
-    <td align="right">2956</td>
-    <td align="right">58</td>
-    <td align="right">5423</td>
-    <td align="right">238</td>
+    <td align="right">2956.00</td>
+    <td align="right">58.00</td>
+    <td align="right">5423.00</td>
+    <td align="right">238.00</td>
   </tr>
   <tr>
     <td>All Proteomes</td>
-    <td align="right">7924</td>
-    <td align="right">122</td>
-    <td align="right">8653</td>
-    <td align="right">458</td>
+    <td align="right">7924.00</td>
+    <td align="right">122.00</td>
+    <td align="right">8653.00</td>
+    <td align="right">458.00</td>
   </tr>
 </table>
 
