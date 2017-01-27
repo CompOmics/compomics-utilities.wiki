@@ -65,7 +65,7 @@ it appears in as well as the corresponding starting positions are returned.
 
 ## Performance ##
 
-For the following benchmark tests, we are using an Intel(R) Xeon(R) 2.80 GHz quad core desktop computer with 16 GB RAM. Note that only one core is used for the performance tests, since the task of mapping independent peptides against a sequence database can be heavily parallelized, the computation time can almost be divided by the number of cores used. We compared both index methods the prior ProteinTree with the new adapted FM-Index. Additionally, we compared the sequence tag mapping with TagRecon[\[6\]](#references).
+For the following benchmark tests, we are using an Intel(R) Xeon(R) 2.80 GHz quad core desktop computer with 16 GB RAM. Note that only one core is used for the performance tests, since the task of mapping independent peptides against a sequence database can be heavily parallelized, the computation time can almost be divided by the number of cores used. We compared both index methods the prior ProteinTree with the new adapted FM-Index. Additionally, we compared the sequence tag mapping with TagRecon [\[6\]](#references).
 
 ### Protein Sequences Databases and Benchmark Datasets ###
 
