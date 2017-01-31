@@ -87,13 +87,13 @@ Human (July 2015):
   * variable modifications: none
   * fragment tolerance: 0.02 Da
 
-Proteogenomics (March 2015) [\[7\]](#references):
+Proteogenomics (March 2015) [\[7\]](#references), [\[8\]](#references):
   * size: 83,721 Proteins, 13,851,427 residues, 0 _X_ residues
   * fixed modifications: Carbamidomethylation of C, Oxidation of M, Acetylation of K
   * variable modifications: Acetylation of peptide N-term, Pyrolidone from Q, Pyrolidone from E
   * fragment tolerance: 0.5 Da
 
-Metaproteomics (January 2013) [\[8\]](#references), [\[9\]](#references):
+Metaproteomics (January 2013) [\[9\]](#references):
   * size 55,152 Proteins, 100,955,085 residues, 2,561,698 _X_ residues
   * fixed modifications: Carbamidomethylation of C
   * variable modifications: Oxidation of M, Pyrolidone from Q, Acetylation of peptide N-term
@@ -400,6 +400,6 @@ _ACM-SIAM Symposium on Discrete Algorithms_, 2003](http://dl.acm.org/citation.cf
 [4] [Huffman, _Proceedings of the Institute of Radio Engineers_, 1952](https://www.ic.tu-berlin.de/fileadmin/fg121/Source-Coding_WS12/selected-readings/10_04051119.pdf)<br>
 [5] [Ferragina and Manzini, _Proceedings of the 41st Annual Symposium on Foundations of Computer Science_, 2000](https://people.unipmn.it/manzini/papers/focs00draft.pdf)<br>
 [6] [Dasari et al., _Journal of Proteome Research_, 2010](http://pubs.acs.org/doi/abs/10.1021/pr900850m)<br>
-[7] [Tanca et al., _PLoS ONE_, 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
-[8] [Menschaert et al., _Molecular & Cellular Proteomics_, 2013](http://www.mcponline.org/content/12/7/1780.long)<br>
-[9] [Crappé et al., _Nucleic Acids Research_, 2014](http://nar.oxfordjournals.org/content/43/5/e29.long)<br>
+[7] [Menschaert et al., _Molecular & Cellular Proteomics_, 2013](http://www.mcponline.org/content/12/7/1780.long)<br>
+[8] [Crappé et al., _Nucleic Acids Research_, 2014](http://nar.oxfordjournals.org/content/43/5/e29.long)<br>
+[9] [Tanca et al., _PLoS ONE_, 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0082981)<br>
