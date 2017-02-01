@@ -378,7 +378,7 @@ o.o.m. = out of memory
 To run PeptideMapper, download the packed zip archive of the latest [compomics-utilities](http://genesis.ugent.be/maven2/com/compomics/utilities/) library, version 4.9.0 or newer.
 
 ```java
-wget http://genesis.ugent.be/maven2/com/compomics/utilities/4.9.0/utilities-4.10.0.zip
+wget http://genesis.ugent.be/maven2/com/compomics/utilities/4.10.0/utilities-4.10.0.zip
 unzip utilities-4.10.0.zip
 cd utilities-4.10.0
 java -cp utilities-4.10.0.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv results.csv
