@@ -126,43 +126,43 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>Yeast</td>
     <td align="right">65.73</td>
     <td align="right">2.55</td>
-    <td align="right">184.30</td>
+    <td align="right">184.3</td>
     <td align="right">7.02</td>
   </tr>
   <tr>
     <td>Mouse</td>
-    <td align="right">212.90</td>
+    <td align="right">212.9</td>
     <td align="right">6.57</td>
-    <td align="right">601.50</td>
+    <td align="right">601.5</td>
     <td align="right">22.02</td>
   </tr>
   <tr>
     <td>Human</td>
-    <td align="right">252.00</td>
+    <td align="right">252.0</td>
     <td align="right">7.49</td>
-    <td align="right">537.90</td>
+    <td align="right">537.9</td>
     <td align="right">26.33</td>
   </tr>
   <tr>
     <td>Proteogenomics</td>
-    <td align="right">526.20</td>
+    <td align="right">526.2</td>
     <td align="right">8.81</td>
-    <td align="right">1211.00</td>
+    <td align="right">1211</td>
     <td align="right">32.38</td>
   </tr>
   <tr>
     <td>Metaproteomics</td>
-    <td align="right">2956.00</td>
+    <td align="right">2956</td>
     <td align="right">58.00</td>
-    <td align="right">5423.00</td>
-    <td align="right">238.00</td>
+    <td align="right">5423</td>
+    <td align="right">238.0</td>
   </tr>
   <tr>
     <td>All Proteomes</td>
-    <td align="right">7924.00</td>
-    <td align="right">122.00</td>
-    <td align="right">8653.00</td>
-    <td align="right">458.00</td>
+    <td align="right">7924</td>
+    <td align="right">122.0</td>
+    <td align="right">8653</td>
+    <td align="right">458.0</td>
   </tr>
 </table>
 
@@ -191,56 +191,56 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td>Yeast</td>
     <td align="right">6.067</td>
     <td align="right">0.041</td>
-    <td align="right">16.960</td>
+    <td align="right">16.96</td>
     <td align="right">0.206</td>
-    <td align="right">22.450</td>
+    <td align="right">22.45</td>
     <td align="right">1.385</td>
-    <td align="right">72.010</td>
-    <td align="right">12.018</td>
+    <td align="right">72.01</td>
+    <td align="right">12.01</td>
   </tr>
   <tr>
     <td>Mouse</td>
-    <td align="right">10.170</td>
+    <td align="right">10.17</td>
     <td align="right">0.057</td>
-    <td align="right">22.480</td>
+    <td align="right">22.48</td>
     <td align="right">0.313</td>
-    <td align="right">35.930</td>
+    <td align="right">35.93</td>
     <td align="right">2.291</td>
-    <td align="right">90.230</td>
-    <td align="right">19.490</td>
+    <td align="right">90.23</td>
+    <td align="right">19.49</td>
   </tr>
   <tr>
     <td>Human</td>
     <td align="right">8.260</td>
     <td align="right">0.056</td>
-    <td align="right">25.850</td>
+    <td align="right">25.85</td>
     <td align="right">0.403</td>
-    <td align="right">123.100</td>
+    <td align="right">123.1</td>
     <td align="right">2.297</td>
     <td align="right">o.o.m.</td>
-    <td align="right">21.350</td>
+    <td align="right">21.35</td>
   </tr>
   <tr>
     <td>Proteogenomics</td>
     <td align="right">8.910</td>
     <td align="right">0.058</td>
-    <td align="right">39.260</td>
+    <td align="right">39.26</td>
     <td align="right">0.262</td>
     <td align="right">259.2</td>
     <td align="right">2.094</td>
     <td align="right">o.o.m.</td>
-    <td align="right">17.710</td>
+    <td align="right">17.71</td>
   </tr>
   <tr>
     <td>Metaproteomics</td>
-    <td align="right">70.720</td>
+    <td align="right">70.72</td>
     <td align="right">0.224</td>
-    <td align="right">1183.800</td>
+    <td align="right">1183</td>
     <td align="right">1.547</td>
-    <td align="right">9015.000</td>
-    <td align="right">13.490</td>
+    <td align="right">9015</td>
+    <td align="right">13.49</td>
     <td align="right">o.o.m.</td>
-    <td align="right">134.500</td>
+    <td align="right">134.5</td>
   </tr>
   <tr>
     <td>All Proteomes</td>
@@ -251,7 +251,7 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
     <td align="right">o.o.m.</td>
     <td align="right">6.270</td>
     <td align="right">o.o.m.</td>
-    <td align="right">62.200</td>
+    <td align="right">62.20</td>
   </tr>
 </table>
 
