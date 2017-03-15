@@ -8,8 +8,6 @@ var trackDownload = function(){
     ga('create', 'UA-36198780-1', 'auto');
     ga('send', 'pageview');
     ga('send', 'event', 'usage', 'download', 'peptide-shaker');
-    
-    console.log("done");
 }
 </script>
 
