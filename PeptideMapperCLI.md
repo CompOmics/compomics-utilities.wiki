@@ -1,4 +1,4 @@
-<script\>var a = 2;</script\>
+<link href="js/main.js" type="text/javascript">
 # PeptideMapperCLI - PeptideMapper Command Line Interface #
 
 [PeptideMapper](https://github.com/compomics/compomics-utilities/wiki/PeptideMapper) can be used to map sequences and sequence tags to a database of protein sequences. This wiki page describes its command line usage.
