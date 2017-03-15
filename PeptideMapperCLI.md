@@ -1,3 +1,21 @@
+<script>
+var trackDownload = function(){
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-36198780-1', 'auto');
+    ga('send', 'pageview');
+    ga('send', 'event', 'usage', 'download', 'peptide-shaker');
+    
+    console.log("done");
+}
+</script>
+
+<a onmouseleave="trackDownload(); return false;" href="http://genesis.ugent.be/maven2/eu/isas/peptideshaker/PeptideShaker/1.16.2/PeptideShaker-1.16.2.zip"><img src="https://github.com/compomics/peptide-shaker/wiki/images/download_button.png" alt="download" /></a>
+
+
 # PeptideMapperCLI - PeptideMapper Command Line Interface #
 
 [PeptideMapper](https://github.com/compomics/compomics-utilities/wiki/PeptideMapper) can be used to map sequences and sequence tags to a database of protein sequences. This wiki page describes its command line usage.
