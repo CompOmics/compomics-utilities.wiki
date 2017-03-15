@@ -1,3 +1,4 @@
+<html>
 <script>
 var trackDownload = function(){
     (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
@@ -10,6 +11,7 @@ var trackDownload = function(){
     ga('send', 'event', 'usage', 'download', 'peptide-shaker');
 }
 </script>
+</html>
 
 <a onmouseleave="trackDownload(); return false;" href="http://genesis.ugent.be/maven2/eu/isas/peptideshaker/PeptideShaker/1.16.2/PeptideShaker-1.16.2.zip"><img src="https://github.com/compomics/peptide-shaker/wiki/images/download_button.png" alt="download" /></a>
 
