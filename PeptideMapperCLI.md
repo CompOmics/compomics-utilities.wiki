@@ -1,4 +1,4 @@
-<a onclick="trackOutboundLink('usage', 'download', 'peptide-shaker', 'http://genesis.ugent.be/maven2/eu/isas/peptideshaker/PeptideShaker/1.16.2/PeptideShaker-1.16.2.zip'); return false;" href="http://genesis.ugent.be/maven2/eu/isas/peptideshaker/PeptideShaker/1.16.2/PeptideShaker-1.16.2.zip"><img src="https://github.com/compomics/peptide-shaker/wiki/images/download_button.png" alt="download" /></a>
+<a href="http://genesis.ugent.be/maven2/eu/isas/peptideshaker/PeptideShaker/1.16.2/PeptideShaker-1.16.2.zip" onclick="trackOutboundLink('usage','download','peptide-shaker','http://genesis.ugent.be/maven2/eu/isas/peptideshaker/PeptideShaker/1.16.2/PeptideShaker-1.16.2.zip'); return false;"><img src="https://github.com/compomics/peptide-shaker/wiki/images/download_button.png" alt="download" /></a>
 
 
 # PeptideMapperCLI - PeptideMapper Command Line Interface #
