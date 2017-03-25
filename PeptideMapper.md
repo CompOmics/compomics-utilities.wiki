@@ -4,7 +4,9 @@ PeptideMapper is a lightweight and efficient application for the mapping of amin
 
 We have implemented queries for peptide sequences as well as sequence tags (alternating series of amino acids and mass gaps as produced by _de novo_ sequencing algorithms).
 
-PeptideMapper can be used standalone in command line or integrated as a dependency in other applications.
+PeptideMapper can be used standalone in command line or integrated as a dependency in other applications. 
+
+When using PeptideMapper, please cite [Kopczynski et al., Bioinformatics, 2017](https://www.ncbi.nlm.nih.gov/pubmed/28334306).
 
 For command line options and format specifications, please refer to [PeptideMapperCLI](https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI). For use as a dependency, please refer to [Usage As Dependency](https://github.com/compomics/compomics-utilities/wiki/UsageAsDependency).
 
