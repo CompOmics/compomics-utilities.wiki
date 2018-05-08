@@ -408,8 +408,9 @@ The following parameters allow controlling specific identification algorithms sp
                           1: Orbitrap/FTICR, 2: TOF, 3: Q-Exactive (Default).
 
 -msgf_fragmentation       MS-GF+ fragmentation id option, 
-                          0: As written in the spectrum or CID if no info (Default), 
+                          0: As written in the spectrum or CID if no info, 
                           1: CID, 2: ETD, 3: HCD, 4: UVPD.
+                          Default is '3'.
 
 -msgf_protocol            MS-GF+ protocol id option.
                           0: Automatic (Default)
@@ -433,11 +434,12 @@ The following parameters allow controlling specific identification algorithms sp
                           0: non-tryptic
                           1: semi-tryptic
                           2: fully-tryptic
-                          default is '2'.
+                          Default is '2'.
 
 -msgf_num_ptms            MS-GF+ max number of PTMs per peptide, default is '2'.
 
--msgf_num_tasks           MS-GF+ number of tasks as an integer, default: internally calculated based on inputs.
+-msgf_num_tasks           MS-GF+ number of tasks as an integer.
+                          Default: internally calculated based on inputs.
 ```
 
 ## OMSSA advanced parameters ##
