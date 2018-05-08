@@ -404,8 +404,8 @@ The following parameters allow controlling specific identification algorithms sp
 -msgf_decoy               MS-GF+ search decoys option, 1: true, 0: false, default is '0'.
 
 -msgf_instrument          MS-GF+ instrument id option, 
-                          0: Low-res LCQ/LTQ (Default), 
-                          1: Orbitrap/FTICR, 2: TOF, 3: Q-Exactive.
+                          0: Low-res LCQ/LTQ, 
+                          1: Orbitrap/FTICR, 2: TOF, 3: Q-Exactive (Default).
 
 -msgf_fragmentation       MS-GF+ fragmentation id option, 
                           0: As written in the spectrum or CID if no info (Default), 
