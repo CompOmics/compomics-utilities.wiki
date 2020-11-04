@@ -2,7 +2,7 @@
 
 # Identification Parameters Command Line Interface #
 
-IdentificationParametersCLI can be used to create or edit an identification parameter file via command line, for use in tools like [SearchGUI](http://compomics.github.io/projects/searchgui.html), [PeptideMapper](https://github.com/compomics/compomics-utilities/wiki/PeptideMapper), [DeNovoGUI](http://compomics.github.io/projects/denovogui.html) and [PeptideShaker](http://compomics.github.io/projects/peptide-shaker.html). Identification parameter files are in the [json](https://en.wikipedia.org/wiki/JSON) format and can also be created in the graphical user interface or using third party tools. Alternatively, the parameters can be created and edited directly in the command lines of [CompOmics-utilities](http://compomics.github.io/projects/compomics-utilities.html), [SearchGUI](http://compomics.github.io/projects/searchgui.html) and [PeptideShaker](http://compomics.github.io/projects/peptide-shaker.html).
+IdentificationParametersCLI can be used to create or edit an identification parameter file via command line, for use in tools like [SearchGUI](http://compomics.github.io/projects/searchgui.html), [PeptideMapper](https://github.com/compomics/compomics-utilities/wiki/PeptideMapper) and [PeptideShaker](http://compomics.github.io/projects/peptide-shaker.html). Identification parameter files are in the [json](https://en.wikipedia.org/wiki/JSON) format and can also be created in the graphical user interface or using third party tools. Alternatively, the parameters can be created and edited directly in the command lines of [CompOmics-utilities](http://compomics.github.io/projects/compomics-utilities.html), [SearchGUI](http://compomics.github.io/projects/searchgui.html) and [PeptideShaker](http://compomics.github.io/projects/peptide-shaker.html).
 
 Note that most of the advanced settings and algorithm specific parameters listed below are for expert usage only. Changes from the default settings should be done with care.
 
@@ -53,11 +53,6 @@ java -cp PeptideShaker-X.Y.Z.jar
 eu.isas.peptideshaker.cmd.IdentificationParametersCLI [parameters]
 ```
 
-```java
-java -cp DeNovoGUI-X.Y.Z.jar 
-com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
-```
-
 ## General parameters ##
 
 ```
@@ -78,12 +73,10 @@ com.compomics.denovogui.cmd.IdentificationParametersCLI [parameters]
 -prec_tol                 Precursor ion mass tolerance, default is '10'.
 
 -prec_ppm                 Precursor ion tolerance unit: ppm (1) or Da (0), default is '1'. 
-                          (NB: Not supported for DeNovoGUI as here only Dalton is used.)
 
 -frag_tol                 Fragment ion mass tolerance, default is '0.5'.
 
 -frag_ppm                 Fragment ion tolerance unit: ppm (1) or Da (0), default is '0'. 
-                          (NB: Not supported for DeNovoGUI as here only Dalton is used.)
 
 -digestion                The type of digestion to consider: 
                           0: Enzyme, 1: Unspecific or 2: Whole Protein. Default is 0.
