@@ -385,7 +385,7 @@ To run PeptideMapper, download the packed zip archive of the latest [compomics-u
 wget http://genesis.ugent.be/maven2/com/compomics/utilities/5.0.34/utilities-5.0.34.zip
 unzip utilities-5.0.34.zip
 cd utilities-5.0.34
-java -cp utilities-5.0.34.jar com.compomics.util.experiment.identification.protein_inference.executable.PeptideMapping -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv results.csv
+java -cp utilities-5.0.34.jar com.compomics.cli.peptide_mapper.PeptideMapperCLI -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv results.csv
 ```
 
 A detailed description of the command line instructions is available [here](https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
