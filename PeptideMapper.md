@@ -379,13 +379,13 @@ For every database listed above, benchmark data sets D = {D1, D2, D3, D4} of dif
 o.o.m. = out of memory
 
 ## Quick Start ##
-To run PeptideMapper, download the packed zip archive of the latest [compomics-utilities](http://genesis.ugent.be/maven2/com/compomics/utilities/) library, version 5.0.34 or newer.
+To run PeptideMapper, download the packed zip archive of the latest [compomics-utilities](http://genesis.ugent.be/maven2/com/compomics/utilities/) library, version 5.0.38 or newer.
 
 ```java
-wget http://genesis.ugent.be/maven2/com/compomics/utilities/5.0.34/utilities-5.0.34.zip
-unzip utilities-5.0.34.zip
-cd utilities-5.0.34
-java -cp utilities-5.0.34.jar com.compomics.cli.peptide_mapper.PeptideMapperCLI -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv results.csv
+wget http://genesis.ugent.be/maven2/com/compomics/utilities/5.0.38/utilities-5.0.38.zip
+unzip utilities-5.0.38.zip
+cd utilities-5.0.38
+java -cp utilities-5.0.38.jar com.compomics.cli.peptide_mapper.PeptideMapperCLI -p exampleFiles/PeptideMapping/yeast.fasta exampleFiles/PeptideMapping/yeast-pep-1k.csv results.csv
 ```
 
 A detailed description of the command line instructions is available [here](https://github.com/compomics/compomics-utilities/wiki/PeptideMapperCLI).
