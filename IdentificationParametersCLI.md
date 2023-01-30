@@ -926,7 +926,7 @@ The following parameters allow controlling specific identification algorithms sp
                           Nucleotide_Substitution_TwoPlus, Other.
 ```
 
-## MetaMorpheus advanced parameters ##
+## Sage advanced parameters ##
 
 ```
 -sage_bucket_size         Sage bucket size, number of fragments in each 
