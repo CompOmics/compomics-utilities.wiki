@@ -970,7 +970,7 @@ The following parameters allow controlling specific identification algorithms sp
 -sage_deisotope           Sage deisotope, perform deisotoping and charge state deconvolution, 
                           default is 'false'.
 
--sage_chimera             Sage search for chimeric/co-fragmenting PSMS, default is 'false'.
+-sage_chimera             Sage search for chimeric/co-fragmenting PSMs, default is 'false'.
 
 -sage_wide_window         Sage ignore `precursor_tol` and search spectra in wide-window/dynamic 
                           precursor tolerance mode, default is 'false'.
