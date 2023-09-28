@@ -967,6 +967,9 @@ The following parameters allow controlling specific identification algorithms sp
 
 -sage_lfq_ppm_tolerance   Sage LFQ ppm tolerance, default is '0.5'.
 
+-sage_lfq_combine_charge_states
+                          Sage LFQ combine charge states, default is 'true'.
+
 -sage_deisotope           Sage deisotope, perform deisotoping and charge state deconvolution, 
                           default is 'false'.
 
