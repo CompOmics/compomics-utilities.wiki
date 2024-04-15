@@ -772,8 +772,6 @@ The following parameters allow controlling specific identification algorithms sp
 
 -tide_min_spectrum_peaks  Tide min spectrum peaks, default is '20'.
 
--tide_spectrum_charges    Tide spectrum charges (1|2|3|all), default is 'all'.
-
 -tide_remove_prec         Tide remove precursor.
                           1: true, 0: false, default is '0'.
 
